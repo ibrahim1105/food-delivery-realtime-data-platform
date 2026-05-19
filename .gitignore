@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Mac files
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data lake generated files
+data_lake/bronze/
+data_lake/silver/
+data_lake/gold/
+
+# Temporary files
+tmp/
+temp/
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Airflow generated files
+airflow/logs/
+airflow/*.pid
+
+# dbt generated files
+dbt_food_delivery/target/
+dbt_food_delivery/dbt_packages/
+dbt_food_delivery/logs/

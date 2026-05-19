@@ -1,0 +1,11 @@
+pandas
+numpy
+faker
+confluent-kafka
+psycopg2-binary
+sqlalchemy
+streamlit
+plotly
+pyspark
+pytest
+python-dotenv
