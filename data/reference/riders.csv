@@ -1,0 +1,1001 @@
+rider_id,rider_name,vehicle_type,city,area,status,rating
+RID000001,James Kennedy,bicycle,Abu Dhabi,Tourist Club Area,available,4.2
+RID000002,John Fernandez,scooter,Abu Dhabi,Corniche,on_delivery,3.9
+RID000003,Nicholas Williams,car,Sharjah,Al Nahda,offline,4.7
+RID000004,Kevin Bennett,bike,Dubai,Dubai Marina,assigned,3.9
+RID000005,Jesus Wolfe,car,Sharjah,Rolla,on_delivery,4.0
+RID000006,Adam Evans,car,Sharjah,Rolla,offline,3.6
+RID000007,Lisa Goodman,car,Dubai,Jumeirah,assigned,3.6
+RID000008,Kathleen Castillo,scooter,Dubai,Dubai Marina,available,4.9
+RID000009,Monica Hudson,car,Sharjah,University City,on_delivery,3.9
+RID000010,Ashley Garcia,bike,Sharjah,Al Taawun,assigned,4.9
+RID000011,James Lawrence,scooter,Abu Dhabi,Corniche,available,3.5
+RID000012,Matthew Werner MD,scooter,Dubai,Dubai Silicon Oasis,on_delivery,3.8
+RID000013,Brian Kramer,bicycle,Sharjah,Muwaileh,on_delivery,4.3
+RID000014,Maria Richardson,scooter,Dubai,Dubai Silicon Oasis,on_delivery,3.5
+RID000015,Curtis Johnson MD,bike,Sharjah,University City,available,3.9
+RID000016,Gina Vasquez,scooter,Sharjah,Al Taawun,offline,4.8
+RID000017,Frank Howell,scooter,Sharjah,Al Nahda,available,3.7
+RID000018,Derrick Preston DVM,car,Dubai,Downtown Dubai,available,4.5
+RID000019,Nicole Smith,bicycle,Dubai,Dubai Silicon Oasis,offline,4.9
+RID000020,Raymond Bennett,scooter,Abu Dhabi,Khalifa City,available,3.6
+RID000021,Diane Bell,bike,Abu Dhabi,Tourist Club Area,offline,4.6
+RID000022,Michelle Murphy,bicycle,Sharjah,Al Majaz,available,3.5
+RID000023,Kimberly Campbell,bike,Abu Dhabi,Khalifa City,assigned,4.4
+RID000024,Patrick Coleman,bike,Abu Dhabi,Yas Island,assigned,4.3
+RID000025,Michael Leblanc,car,Abu Dhabi,Mussafah,on_delivery,3.2
+RID000026,Christina Barker,car,Dubai,Downtown Dubai,available,4.8
+RID000027,Cynthia Rodriguez,bicycle,Sharjah,Al Taawun,available,4.6
+RID000028,Michael Matthews,bicycle,Dubai,Bur Dubai,available,4.3
+RID000029,Joseph Hunter,bike,Sharjah,Al Taawun,on_delivery,4.2
+RID000030,James Proctor,bike,Abu Dhabi,Corniche,available,3.2
+RID000031,George Mcdonald,bike,Abu Dhabi,Corniche,available,3.3
+RID000032,Sean Long,car,Abu Dhabi,Yas Island,offline,4.4
+RID000033,Gregory Baker,car,Sharjah,Rolla,offline,4.0
+RID000034,Angela Carter,car,Abu Dhabi,Mussafah,assigned,3.1
+RID000035,Samantha Gardner,bicycle,Abu Dhabi,Mussafah,offline,4.1
+RID000036,Heather Sullivan,bike,Dubai,Dubai Marina,on_delivery,3.8
+RID000037,Nicole Velasquez,bike,Abu Dhabi,Al Reem Island,assigned,4.4
+RID000038,Kenneth Stewart,bike,Abu Dhabi,Khalifa City,available,4.0
+RID000039,James Harvey,car,Dubai,Al Barsha,on_delivery,4.7
+RID000040,Elizabeth Woods,car,Sharjah,Al Majaz,assigned,3.7
+RID000041,Kirk Smith,car,Abu Dhabi,Tourist Club Area,offline,3.8
+RID000042,Dennis Smith,bicycle,Abu Dhabi,Mussafah,on_delivery,3.8
+RID000043,Denise Martin,bike,Sharjah,Al Qasimia,available,4.2
+RID000044,Laura Brown,bike,Abu Dhabi,Khalifa City,available,3.9
+RID000045,Angela Smith,scooter,Dubai,Downtown Dubai,on_delivery,3.4
+RID000046,Rebecca Duke,scooter,Dubai,Dubai Silicon Oasis,assigned,3.2
+RID000047,Desiree Kerr,scooter,Dubai,Dubai Silicon Oasis,available,3.3
+RID000048,Jesse Morrison,bicycle,Dubai,Jumeirah,on_delivery,3.2
+RID000049,Amanda Delacruz,bike,Abu Dhabi,Corniche,on_delivery,4.4
+RID000050,Daniel Jordan,car,Abu Dhabi,Al Reem Island,assigned,3.5
+RID000051,Amber Haas,scooter,Sharjah,University City,assigned,4.0
+RID000052,James Cunningham,bicycle,Dubai,Deira,offline,3.6
+RID000053,Eric Beck,bicycle,Dubai,Deira,on_delivery,3.4
+RID000054,Paul Moore,scooter,Dubai,Bur Dubai,on_delivery,3.5
+RID000055,Michelle Santos,car,Sharjah,University City,assigned,4.8
+RID000056,Alyssa Walker,car,Dubai,Business Bay,assigned,3.9
+RID000057,Tyler Hardy DDS,bicycle,Abu Dhabi,Yas Island,available,4.4
+RID000058,Gordon James,scooter,Sharjah,University City,on_delivery,4.5
+RID000059,James Diaz DDS,bicycle,Sharjah,Al Nahda,assigned,4.4
+RID000060,Vincent Williams MD,bike,Sharjah,Al Qasimia,available,4.3
+RID000061,Richard Brown,car,Abu Dhabi,Tourist Club Area,offline,3.5
+RID000062,Kimberly Smith,bicycle,Abu Dhabi,Corniche,available,3.2
+RID000063,Miguel Butler,car,Dubai,Mirdif,on_delivery,3.6
+RID000064,Anna Gillespie,scooter,Dubai,Dubai Marina,available,4.9
+RID000065,Parker Robertson,car,Sharjah,Rolla,assigned,4.8
+RID000066,William Martinez,scooter,Dubai,Business Bay,available,3.4
+RID000067,Tony Smith,bike,Sharjah,Rolla,on_delivery,4.5
+RID000068,Deborah Doyle,bike,Sharjah,Al Qasimia,on_delivery,4.0
+RID000069,Jaime Stephens,car,Sharjah,Al Nahda,available,4.6
+RID000070,Martha Hudson,bike,Dubai,JLT,available,3.9
+RID000071,Richard Walsh,bicycle,Dubai,JLT,available,3.1
+RID000072,Brian Logan,car,Dubai,Deira,offline,3.6
+RID000073,Amber Hogan,car,Abu Dhabi,Corniche,offline,3.3
+RID000074,Julie Elliott,car,Dubai,Al Barsha,offline,4.7
+RID000075,David Sandoval,bicycle,Sharjah,Al Majaz,assigned,3.2
+RID000076,Charles Garcia,bicycle,Sharjah,Al Qasimia,available,3.4
+RID000077,Douglas Kim,scooter,Abu Dhabi,Yas Island,available,3.7
+RID000078,Angel Coleman,car,Dubai,Dubai Marina,available,3.1
+RID000079,Chad Price,car,Dubai,Deira,on_delivery,4.8
+RID000080,Jennifer Torres,scooter,Abu Dhabi,Corniche,assigned,4.5
+RID000081,Michael Martinez,bicycle,Dubai,Dubai Silicon Oasis,assigned,3.5
+RID000082,Steve Phillips,car,Sharjah,Al Majaz,available,4.6
+RID000083,Cheryl Rodriguez,car,Sharjah,Rolla,offline,3.2
+RID000084,Deanna Robinson,bicycle,Abu Dhabi,Mussafah,on_delivery,4.8
+RID000085,Carla Deleon,car,Abu Dhabi,Mussafah,available,4.3
+RID000086,Cynthia Bishop,bike,Abu Dhabi,Tourist Club Area,offline,3.3
+RID000087,Justin Diaz,car,Sharjah,Muwaileh,available,4.9
+RID000088,Jack Snyder,bicycle,Sharjah,Rolla,offline,4.5
+RID000089,Justin Russell,scooter,Dubai,Bur Dubai,on_delivery,4.2
+RID000090,Shawn Padilla,bike,Abu Dhabi,Khalifa City,offline,3.9
+RID000091,Eric Martinez,scooter,Dubai,Deira,available,3.4
+RID000092,Kevin Fox,car,Dubai,Jumeirah,assigned,3.5
+RID000093,Karen Sanchez,scooter,Dubai,Downtown Dubai,available,3.9
+RID000094,Jennifer Simmons,bicycle,Sharjah,Muwaileh,offline,4.2
+RID000095,Matthew Matthews DDS,bike,Dubai,Mirdif,on_delivery,5.0
+RID000096,Michael Hansen,bicycle,Sharjah,Al Nahda,on_delivery,3.7
+RID000097,Robin Contreras,bike,Dubai,Jumeirah,assigned,3.4
+RID000098,Victoria Mckinney,bike,Abu Dhabi,Al Reem Island,assigned,3.8
+RID000099,Anna Figueroa,bike,Sharjah,Muwaileh,available,4.4
+RID000100,Peggy Yoder,bike,Dubai,Mirdif,available,4.6
+RID000101,Theresa Richards,car,Sharjah,Al Majaz,on_delivery,4.8
+RID000102,Robin Cooper,scooter,Sharjah,University City,available,3.6
+RID000103,Lee Hansen,scooter,Sharjah,Al Taawun,assigned,4.4
+RID000104,Heather Shah,bicycle,Abu Dhabi,Tourist Club Area,offline,4.6
+RID000105,Maria Miller,bicycle,Abu Dhabi,Mussafah,assigned,4.0
+RID000106,Richard Byrd,bicycle,Sharjah,Rolla,on_delivery,4.7
+RID000107,Sarah Elliott,bike,Dubai,JLT,available,3.9
+RID000108,Michael Woods,scooter,Sharjah,Muwaileh,assigned,4.0
+RID000109,Michelle Small,scooter,Sharjah,Al Qasimia,assigned,5.0
+RID000110,Troy Murphy,car,Abu Dhabi,Mussafah,offline,3.5
+RID000111,Mark Johnson,car,Abu Dhabi,Khalifa City,available,3.0
+RID000112,Yvonne Proctor,bicycle,Sharjah,Al Taawun,available,3.6
+RID000113,Eric Wu,scooter,Sharjah,Al Nahda,on_delivery,3.6
+RID000114,Brandy Osborne,bicycle,Sharjah,Al Qasimia,available,4.7
+RID000115,Pamela Beasley,car,Sharjah,Al Taawun,on_delivery,3.6
+RID000116,Jordan Graham,bicycle,Dubai,Dubai Silicon Oasis,available,4.2
+RID000117,Misty Boyd,car,Abu Dhabi,Al Reem Island,assigned,3.9
+RID000118,Kelli Luna,car,Dubai,JLT,on_delivery,4.9
+RID000119,Michael Woods,scooter,Dubai,Deira,assigned,4.5
+RID000120,James Sullivan,bike,Abu Dhabi,Khalifa City,offline,4.9
+RID000121,Karen Salas,scooter,Sharjah,Al Qasimia,on_delivery,4.8
+RID000122,Fernando Davis,bicycle,Abu Dhabi,Corniche,offline,3.1
+RID000123,Justin Rodriguez,scooter,Abu Dhabi,Khalifa City,available,3.4
+RID000124,Christopher Melendez,bike,Dubai,Business Bay,available,4.4
+RID000125,Dana Walsh,scooter,Abu Dhabi,Khalifa City,offline,3.9
+RID000126,Kristin Wilson,scooter,Sharjah,Rolla,offline,4.5
+RID000127,Anthony Allen,car,Sharjah,Al Qasimia,assigned,4.3
+RID000128,Stephen Miller,car,Abu Dhabi,Al Reem Island,offline,3.9
+RID000129,Jill Poole,bike,Abu Dhabi,Khalifa City,on_delivery,3.6
+RID000130,Hayley Martinez,bike,Abu Dhabi,Mussafah,offline,3.5
+RID000131,Michelle Arnold,scooter,Dubai,Deira,available,4.9
+RID000132,Ricky Johnson,bicycle,Dubai,Dubai Marina,assigned,3.5
+RID000133,Tina Murphy,bike,Dubai,Downtown Dubai,assigned,3.1
+RID000134,William Hutchinson,scooter,Dubai,Bur Dubai,offline,3.8
+RID000135,Kayla Evans,bike,Dubai,Downtown Dubai,offline,4.7
+RID000136,Angela Bright,scooter,Dubai,Mirdif,on_delivery,4.4
+RID000137,Edward Russell,scooter,Dubai,Deira,available,3.2
+RID000138,Corey Conrad,bike,Abu Dhabi,Tourist Club Area,on_delivery,4.8
+RID000139,Amanda Woods,car,Dubai,Al Barsha,offline,4.5
+RID000140,Adriana Rice,bicycle,Dubai,Dubai Marina,assigned,4.0
+RID000141,Derrick Black,scooter,Dubai,Al Barsha,on_delivery,4.2
+RID000142,Collin Taylor,bicycle,Sharjah,Al Taawun,on_delivery,4.0
+RID000143,Carrie Figueroa,scooter,Dubai,Dubai Marina,offline,4.1
+RID000144,Allen Oliver,bicycle,Sharjah,University City,offline,3.6
+RID000145,Dillon White,bike,Abu Dhabi,Tourist Club Area,offline,3.9
+RID000146,Debra Willis,scooter,Sharjah,Al Nahda,offline,4.2
+RID000147,Timothy Morales,bicycle,Abu Dhabi,Corniche,offline,4.4
+RID000148,Robert Rodriguez,car,Dubai,Dubai Silicon Oasis,on_delivery,3.0
+RID000149,Robert Williams,bicycle,Dubai,Jumeirah,available,4.2
+RID000150,Nicholas White,scooter,Abu Dhabi,Khalifa City,assigned,3.9
+RID000151,Cheryl Clark,bike,Dubai,Al Barsha,on_delivery,4.2
+RID000152,Bianca Benson,bicycle,Dubai,Business Bay,on_delivery,4.2
+RID000153,Christina Moreno,bike,Dubai,Mirdif,assigned,4.3
+RID000154,Joseph Scott,bicycle,Abu Dhabi,Yas Island,assigned,3.3
+RID000155,Shannon Fox,bicycle,Dubai,Deira,on_delivery,3.5
+RID000156,Adam Lane,bicycle,Sharjah,Rolla,offline,4.9
+RID000157,Lisa Green,bicycle,Abu Dhabi,Al Reem Island,assigned,4.0
+RID000158,Justin Williams,bike,Sharjah,Rolla,on_delivery,4.0
+RID000159,Carrie Carlson,bicycle,Sharjah,University City,on_delivery,3.2
+RID000160,Daniel Huber,bicycle,Abu Dhabi,Khalifa City,assigned,4.5
+RID000161,Joel Ramsey,scooter,Abu Dhabi,Al Reem Island,on_delivery,4.4
+RID000162,Marisa Holland,bike,Sharjah,Al Nahda,assigned,3.9
+RID000163,Lisa Clark,bicycle,Sharjah,University City,assigned,4.3
+RID000164,Bryan Green,scooter,Sharjah,Rolla,available,3.8
+RID000165,Kimberly Turner,scooter,Sharjah,University City,on_delivery,4.6
+RID000166,Shane Buchanan,bicycle,Dubai,Al Barsha,on_delivery,3.7
+RID000167,Carl Anderson,bike,Abu Dhabi,Tourist Club Area,offline,4.2
+RID000168,Glenda Peck,bike,Abu Dhabi,Yas Island,available,4.9
+RID000169,Ryan Lucas,scooter,Sharjah,Rolla,assigned,3.7
+RID000170,Katherine Fuller,bike,Dubai,Dubai Marina,on_delivery,4.6
+RID000171,Joanna Banks,bike,Sharjah,Al Nahda,offline,4.1
+RID000172,John Love,car,Dubai,Dubai Marina,on_delivery,4.6
+RID000173,Amy Bird,bike,Dubai,Mirdif,on_delivery,3.0
+RID000174,Jason Parsons,car,Sharjah,Al Nahda,assigned,3.6
+RID000175,Jessica Garza,bicycle,Dubai,Dubai Silicon Oasis,available,3.7
+RID000176,Sarah Kemp,car,Abu Dhabi,Khalifa City,available,4.0
+RID000177,William Novak,scooter,Abu Dhabi,Khalifa City,offline,4.9
+RID000178,Nancy Villegas,bicycle,Sharjah,Al Qasimia,available,3.1
+RID000179,Arthur Lang,car,Dubai,Downtown Dubai,on_delivery,4.9
+RID000180,Samantha Mitchell,bike,Sharjah,Al Qasimia,available,3.6
+RID000181,David Long,bike,Dubai,Downtown Dubai,offline,3.7
+RID000182,Stephanie Santos,scooter,Dubai,Downtown Dubai,available,4.2
+RID000183,Lawrence Simpson,bicycle,Sharjah,Al Qasimia,assigned,3.6
+RID000184,Robert Stephens,car,Abu Dhabi,Mussafah,available,3.4
+RID000185,Gregory Clark,bicycle,Abu Dhabi,Corniche,available,4.9
+RID000186,David Lopez,bicycle,Sharjah,University City,assigned,3.5
+RID000187,Natalie Nichols,bicycle,Abu Dhabi,Khalifa City,offline,3.7
+RID000188,Sean Yu DDS,bicycle,Abu Dhabi,Yas Island,on_delivery,3.3
+RID000189,Zachary Franklin,bike,Sharjah,Al Taawun,on_delivery,3.9
+RID000190,Danielle Morgan,scooter,Dubai,Mirdif,assigned,4.2
+RID000191,Adam Lucas,car,Abu Dhabi,Khalifa City,offline,4.6
+RID000192,Scott Rodriguez,bicycle,Dubai,Deira,on_delivery,4.1
+RID000193,Colton Kelly DVM,bike,Abu Dhabi,Yas Island,assigned,4.5
+RID000194,Jacob Morrow,bike,Abu Dhabi,Al Reem Island,assigned,4.2
+RID000195,Christopher Stein,car,Sharjah,Al Taawun,on_delivery,4.4
+RID000196,Natalie Mcdaniel,car,Sharjah,Al Nahda,assigned,3.4
+RID000197,Andre Olson,bike,Dubai,Jumeirah,on_delivery,4.2
+RID000198,Alexandria Lopez,scooter,Sharjah,Al Nahda,on_delivery,3.7
+RID000199,Jasmine Collins,scooter,Dubai,Bur Dubai,assigned,3.9
+RID000200,Kevin Nielsen,scooter,Dubai,Deira,available,3.8
+RID000201,David Singleton,scooter,Abu Dhabi,Tourist Club Area,offline,4.0
+RID000202,Shawn Buck,bike,Sharjah,Muwaileh,on_delivery,4.4
+RID000203,Christopher Johnson,bicycle,Abu Dhabi,Khalifa City,offline,4.6
+RID000204,Austin Fischer,car,Sharjah,Al Majaz,available,3.7
+RID000205,Stacey Smith,bicycle,Dubai,JLT,on_delivery,3.2
+RID000206,Julie Strong,bike,Dubai,Dubai Silicon Oasis,on_delivery,4.5
+RID000207,Terry Sloan,scooter,Sharjah,Al Nahda,on_delivery,4.4
+RID000208,Cynthia Hudson,bike,Dubai,Jumeirah,available,3.9
+RID000209,James Solis,bike,Dubai,Dubai Silicon Oasis,offline,3.9
+RID000210,Anne Brooks,car,Sharjah,Al Nahda,assigned,3.8
+RID000211,Stephanie Johnson,bicycle,Sharjah,University City,available,3.9
+RID000212,Bradley Vincent Jr.,scooter,Abu Dhabi,Khalifa City,offline,3.7
+RID000213,David Morales,bike,Sharjah,Rolla,available,4.9
+RID000214,Bethany Wagner,car,Abu Dhabi,Yas Island,offline,3.9
+RID000215,Brittany Valentine,scooter,Abu Dhabi,Mussafah,assigned,4.4
+RID000216,Jason Peterson,car,Sharjah,Muwaileh,offline,4.2
+RID000217,Alexander Herman,bicycle,Sharjah,Rolla,available,3.5
+RID000218,Anthony Norton,car,Abu Dhabi,Khalifa City,assigned,5.0
+RID000219,Nicole Adams,scooter,Abu Dhabi,Tourist Club Area,available,3.1
+RID000220,Teresa Jones,bicycle,Abu Dhabi,Corniche,on_delivery,4.6
+RID000221,Tina Valdez,car,Abu Dhabi,Yas Island,available,3.2
+RID000222,Wayne Wilson,car,Sharjah,Al Taawun,on_delivery,4.3
+RID000223,Barbara Griffith,bike,Abu Dhabi,Tourist Club Area,available,4.3
+RID000224,Matthew Kelly,scooter,Dubai,Deira,offline,4.2
+RID000225,Robert Cuevas,scooter,Sharjah,Al Taawun,available,3.6
+RID000226,Kimberly Turner,scooter,Abu Dhabi,Al Reem Island,available,4.8
+RID000227,Alicia Short,scooter,Abu Dhabi,Khalifa City,assigned,4.5
+RID000228,Willie Mcconnell,bike,Dubai,Dubai Marina,available,3.7
+RID000229,Kimberly Bradford,bicycle,Abu Dhabi,Tourist Club Area,offline,3.6
+RID000230,Tina Smith,scooter,Sharjah,Al Taawun,on_delivery,4.7
+RID000231,Jennifer Gilbert,scooter,Sharjah,Al Majaz,on_delivery,3.3
+RID000232,Jennifer Harris,scooter,Abu Dhabi,Corniche,offline,3.8
+RID000233,Christine Morton,car,Sharjah,Al Majaz,on_delivery,3.3
+RID000234,Aaron White,scooter,Abu Dhabi,Yas Island,offline,4.7
+RID000235,Gregory Johnson,bike,Sharjah,Al Nahda,available,3.2
+RID000236,Gregory Rodriguez,bike,Sharjah,Al Majaz,available,4.1
+RID000237,James Rodriguez,scooter,Abu Dhabi,Tourist Club Area,assigned,4.5
+RID000238,Lucas Gonzalez,car,Sharjah,Al Taawun,available,4.2
+RID000239,Johnny Burke,car,Abu Dhabi,Khalifa City,offline,4.6
+RID000240,William Taylor,car,Dubai,Dubai Silicon Oasis,available,5.0
+RID000241,Robert Miller,scooter,Sharjah,Al Taawun,assigned,3.8
+RID000242,Mary Schneider,car,Abu Dhabi,Corniche,available,3.1
+RID000243,Brenda Sampson,bicycle,Dubai,Dubai Marina,available,4.6
+RID000244,Harold Gonzalez,bicycle,Sharjah,Al Taawun,assigned,4.2
+RID000245,Sara Parks,bike,Dubai,Dubai Marina,available,4.9
+RID000246,Belinda Sanford,bike,Sharjah,Al Majaz,available,3.8
+RID000247,Candice Gutierrez,bike,Dubai,Deira,available,3.7
+RID000248,Nicholas Hood,car,Dubai,Business Bay,available,3.4
+RID000249,Brandon Mccarty,bicycle,Abu Dhabi,Mussafah,assigned,4.1
+RID000250,Jesse Kaufman,car,Abu Dhabi,Mussafah,offline,3.4
+RID000251,Anthony Hall,bike,Abu Dhabi,Tourist Club Area,offline,4.5
+RID000252,Elizabeth Rivera,car,Abu Dhabi,Corniche,available,3.4
+RID000253,Amanda Hoffman,car,Dubai,JLT,on_delivery,4.7
+RID000254,David Gibbs,bike,Dubai,Dubai Marina,offline,3.0
+RID000255,Lindsay Elliott,car,Abu Dhabi,Al Reem Island,available,3.9
+RID000256,Mrs. Jennifer Mcclure,scooter,Abu Dhabi,Khalifa City,on_delivery,4.6
+RID000257,Kristie Montgomery,scooter,Dubai,Dubai Silicon Oasis,assigned,4.1
+RID000258,Sarah Smith,scooter,Sharjah,Al Nahda,on_delivery,4.9
+RID000259,Jesse Kennedy,bike,Abu Dhabi,Mussafah,on_delivery,3.0
+RID000260,Tammy Garcia,bike,Abu Dhabi,Mussafah,assigned,3.9
+RID000261,Jeremy Ellison,bike,Dubai,Dubai Marina,available,3.7
+RID000262,Michael Young,car,Dubai,Business Bay,assigned,4.4
+RID000263,Jay Garcia,car,Sharjah,Al Nahda,available,3.6
+RID000264,Spencer Navarro,scooter,Abu Dhabi,Al Reem Island,assigned,4.0
+RID000265,Keith Morales,scooter,Dubai,Bur Dubai,available,4.3
+RID000266,Jennifer Strickland,bike,Abu Dhabi,Yas Island,on_delivery,3.8
+RID000267,John Charles,bike,Dubai,Business Bay,available,4.1
+RID000268,Jeffrey Ross,bicycle,Sharjah,Al Qasimia,on_delivery,3.1
+RID000269,Charles Cobb,scooter,Dubai,Dubai Marina,assigned,4.1
+RID000270,Jerome Perez,bike,Sharjah,Rolla,assigned,4.2
+RID000271,Melissa Freeman,scooter,Dubai,Al Barsha,offline,4.0
+RID000272,Stacy Martinez,bicycle,Sharjah,Al Majaz,offline,4.2
+RID000273,Adrian Caldwell,car,Sharjah,Al Nahda,on_delivery,4.2
+RID000274,Tammie Scott,bicycle,Dubai,Deira,offline,3.1
+RID000275,David Clark,car,Sharjah,Muwaileh,assigned,4.7
+RID000276,Aaron Gardner,bicycle,Sharjah,Rolla,available,4.1
+RID000277,April Vasquez,scooter,Abu Dhabi,Al Reem Island,on_delivery,4.0
+RID000278,James Gilbert,bike,Sharjah,Al Taawun,assigned,5.0
+RID000279,Angela Cannon,bicycle,Dubai,Downtown Dubai,offline,4.7
+RID000280,Jenny Miller,car,Abu Dhabi,Corniche,assigned,4.3
+RID000281,Ashley Alvarez,bike,Abu Dhabi,Khalifa City,offline,4.9
+RID000282,Ashley Randall,bike,Sharjah,Muwaileh,on_delivery,3.5
+RID000283,Jennifer Moore,scooter,Sharjah,Rolla,offline,3.6
+RID000284,Krista Weaver,scooter,Sharjah,Al Qasimia,offline,3.4
+RID000285,Wesley Herrera,bicycle,Abu Dhabi,Corniche,on_delivery,4.2
+RID000286,Jessica Gibbs,scooter,Abu Dhabi,Mussafah,available,4.5
+RID000287,Jeffrey Potts,scooter,Abu Dhabi,Al Reem Island,available,4.5
+RID000288,Lisa Brown,bicycle,Abu Dhabi,Yas Island,assigned,3.9
+RID000289,Linda Rodriguez,scooter,Abu Dhabi,Yas Island,assigned,4.3
+RID000290,Willie Beard,car,Dubai,Bur Dubai,on_delivery,3.6
+RID000291,Pamela Rosario,scooter,Dubai,Jumeirah,available,4.9
+RID000292,Aaron Nichols,bicycle,Abu Dhabi,Yas Island,available,3.5
+RID000293,Lisa Jenkins,scooter,Abu Dhabi,Tourist Club Area,on_delivery,4.8
+RID000294,Tina Garrett,scooter,Dubai,Deira,assigned,4.3
+RID000295,Samantha Diaz,bicycle,Sharjah,Muwaileh,assigned,3.4
+RID000296,Brian Hart,bike,Abu Dhabi,Khalifa City,available,3.9
+RID000297,Jamie Smith,scooter,Dubai,Downtown Dubai,available,4.9
+RID000298,Curtis Nelson,car,Sharjah,Muwaileh,available,3.9
+RID000299,Joshua Powell,scooter,Sharjah,Al Majaz,on_delivery,3.9
+RID000300,Stephanie Houston,car,Dubai,Downtown Dubai,offline,4.8
+RID000301,Dustin Crawford,bike,Sharjah,Al Nahda,assigned,4.6
+RID000302,Jasmine Joyce,car,Abu Dhabi,Tourist Club Area,on_delivery,4.5
+RID000303,Martin Davidson,scooter,Abu Dhabi,Yas Island,on_delivery,4.3
+RID000304,Veronica Carr,bike,Dubai,Mirdif,assigned,3.3
+RID000305,Denise Tucker,bike,Abu Dhabi,Tourist Club Area,available,4.0
+RID000306,Ashley Coleman,car,Sharjah,Muwaileh,available,4.7
+RID000307,Jonathan Ramos,bike,Dubai,Dubai Silicon Oasis,available,3.8
+RID000308,Daniel Hamilton,bicycle,Abu Dhabi,Mussafah,offline,4.1
+RID000309,Rebecca Thomas,scooter,Dubai,Downtown Dubai,on_delivery,3.3
+RID000310,Robert Little,bike,Dubai,Deira,assigned,4.7
+RID000311,Matthew Jacobs,scooter,Sharjah,Rolla,available,3.6
+RID000312,Katherine Haynes,scooter,Dubai,Mirdif,on_delivery,3.7
+RID000313,Angela Moreno,scooter,Abu Dhabi,Yas Island,available,4.2
+RID000314,Donna Rodriguez,scooter,Dubai,Mirdif,on_delivery,4.9
+RID000315,Penny Merritt,bike,Sharjah,University City,offline,4.4
+RID000316,Eddie Jacobson,bicycle,Dubai,Dubai Marina,assigned,3.7
+RID000317,Jennifer Tanner,bicycle,Dubai,Bur Dubai,on_delivery,3.8
+RID000318,Aaron Bell,bike,Dubai,Al Barsha,available,3.5
+RID000319,Janice Andrade,bike,Dubai,Downtown Dubai,on_delivery,4.1
+RID000320,Cassidy Benton,scooter,Abu Dhabi,Corniche,assigned,4.0
+RID000321,Natalie Li,bike,Sharjah,Muwaileh,available,4.4
+RID000322,Tammie Powers,car,Abu Dhabi,Khalifa City,available,3.2
+RID000323,Jon Farmer,bike,Sharjah,University City,assigned,3.9
+RID000324,Justin Osborne,scooter,Sharjah,University City,offline,4.2
+RID000325,Sean Fuller,scooter,Sharjah,Muwaileh,available,4.0
+RID000326,Michael Powell,bicycle,Abu Dhabi,Corniche,offline,3.3
+RID000327,Eric Ibarra,bike,Dubai,Business Bay,on_delivery,4.4
+RID000328,Andres Warren,bike,Sharjah,Rolla,on_delivery,4.9
+RID000329,Jordan Cortez,car,Dubai,Dubai Marina,available,4.5
+RID000330,Rickey Lee,car,Dubai,Al Barsha,available,4.6
+RID000331,Megan Lee,car,Abu Dhabi,Corniche,offline,3.6
+RID000332,Julie Berg,car,Abu Dhabi,Al Reem Island,assigned,4.5
+RID000333,Nicole Harrison,bicycle,Abu Dhabi,Tourist Club Area,assigned,4.6
+RID000334,Luis Coleman,scooter,Sharjah,University City,available,5.0
+RID000335,Stacey Gutierrez,bike,Abu Dhabi,Corniche,offline,4.1
+RID000336,Robert Glover,car,Sharjah,Rolla,offline,3.2
+RID000337,Christina Lee,bicycle,Sharjah,Rolla,assigned,4.2
+RID000338,Denise Potts,bike,Abu Dhabi,Yas Island,assigned,4.8
+RID000339,Daniel Patterson,bicycle,Dubai,Business Bay,on_delivery,3.7
+RID000340,James Woods,bike,Sharjah,Muwaileh,assigned,4.9
+RID000341,Elizabeth Adams,bike,Dubai,Dubai Marina,available,3.6
+RID000342,Lisa Shaffer,car,Abu Dhabi,Corniche,available,4.3
+RID000343,Jerry Wang,scooter,Abu Dhabi,Yas Island,available,5.0
+RID000344,Michael Jackson,car,Dubai,Dubai Silicon Oasis,on_delivery,4.3
+RID000345,Kevin Miles,bicycle,Abu Dhabi,Khalifa City,offline,4.8
+RID000346,Amanda Martinez MD,car,Dubai,Jumeirah,available,4.8
+RID000347,Kyle Kerr,bicycle,Sharjah,Rolla,available,3.2
+RID000348,Steven Beck,scooter,Dubai,Downtown Dubai,offline,4.2
+RID000349,Deborah Davis,bicycle,Sharjah,University City,offline,4.7
+RID000350,Benjamin Franco,scooter,Dubai,Dubai Marina,offline,5.0
+RID000351,Sarah Brown,bicycle,Abu Dhabi,Mussafah,assigned,4.2
+RID000352,Karen Jones,bicycle,Dubai,JLT,assigned,3.1
+RID000353,Crystal Quinn,bike,Sharjah,Al Qasimia,available,4.7
+RID000354,Daniel Perkins,bicycle,Abu Dhabi,Al Reem Island,offline,4.8
+RID000355,Vincent Esparza,car,Sharjah,University City,available,3.1
+RID000356,Kenneth Baldwin,bicycle,Abu Dhabi,Khalifa City,on_delivery,3.1
+RID000357,Christy Sawyer,bicycle,Dubai,Jumeirah,on_delivery,3.8
+RID000358,Courtney Davis,scooter,Sharjah,Al Nahda,offline,3.5
+RID000359,Robin Rocha,bike,Sharjah,Rolla,on_delivery,5.0
+RID000360,John Hanna,bicycle,Abu Dhabi,Tourist Club Area,on_delivery,3.8
+RID000361,Christopher Thompson,scooter,Abu Dhabi,Khalifa City,assigned,3.1
+RID000362,Bradley Munoz,bike,Abu Dhabi,Corniche,assigned,3.2
+RID000363,Joseph Mccarty,bike,Abu Dhabi,Tourist Club Area,offline,3.5
+RID000364,Cheryl Barrera,scooter,Dubai,Downtown Dubai,available,4.4
+RID000365,Jennifer Oconnell,car,Abu Dhabi,Al Reem Island,on_delivery,4.2
+RID000366,Jacqueline Williams,car,Sharjah,Rolla,assigned,3.7
+RID000367,Zachary Mcintyre,bicycle,Abu Dhabi,Khalifa City,available,4.9
+RID000368,Danielle Perkins,car,Sharjah,Al Taawun,assigned,3.9
+RID000369,Ryan Williams,car,Sharjah,University City,assigned,4.7
+RID000370,Joseph Stevens,scooter,Abu Dhabi,Corniche,offline,3.6
+RID000371,Jose Rice,scooter,Sharjah,Al Taawun,available,4.9
+RID000372,Sarah Thompson,bike,Abu Dhabi,Mussafah,available,4.7
+RID000373,Charles Owens,bicycle,Dubai,Downtown Dubai,offline,4.0
+RID000374,Melissa Wade,scooter,Dubai,JLT,available,3.9
+RID000375,John Heath,bike,Dubai,Jumeirah,on_delivery,3.9
+RID000376,Richard Gonzalez,scooter,Sharjah,Al Majaz,assigned,3.8
+RID000377,Michael Elliott,car,Sharjah,Al Majaz,on_delivery,3.7
+RID000378,Jeffrey Garner,bike,Sharjah,Al Nahda,on_delivery,3.3
+RID000379,Linda Carr,car,Abu Dhabi,Mussafah,on_delivery,3.4
+RID000380,Robert Duran,scooter,Sharjah,Al Taawun,assigned,4.3
+RID000381,Steven Smith,scooter,Abu Dhabi,Corniche,assigned,3.8
+RID000382,Kelsey Herman,car,Abu Dhabi,Tourist Club Area,available,4.1
+RID000383,Matthew Allison,bike,Abu Dhabi,Tourist Club Area,on_delivery,4.4
+RID000384,Joshua Brown,scooter,Abu Dhabi,Al Reem Island,available,3.6
+RID000385,David Jones,scooter,Abu Dhabi,Al Reem Island,on_delivery,3.8
+RID000386,Adam Gross,car,Abu Dhabi,Khalifa City,on_delivery,3.7
+RID000387,Arthur Walker,bicycle,Sharjah,Al Taawun,offline,4.5
+RID000388,Ashley Hogan,bike,Abu Dhabi,Khalifa City,on_delivery,4.9
+RID000389,Evan Carson,bicycle,Dubai,JLT,on_delivery,4.5
+RID000390,Anthony Booth,car,Abu Dhabi,Al Reem Island,available,4.1
+RID000391,Matthew Martinez,car,Abu Dhabi,Yas Island,offline,3.2
+RID000392,Adam Evans,car,Dubai,JLT,on_delivery,4.2
+RID000393,Brad Williams,scooter,Dubai,JLT,on_delivery,3.7
+RID000394,Shawn Hess,scooter,Abu Dhabi,Tourist Club Area,offline,3.3
+RID000395,Renee Sandoval,car,Abu Dhabi,Corniche,on_delivery,3.4
+RID000396,Michael Jones,bike,Dubai,Bur Dubai,on_delivery,4.9
+RID000397,Pamela Mcneil,scooter,Sharjah,Muwaileh,offline,4.5
+RID000398,Lori Jenkins,bike,Dubai,Dubai Marina,offline,3.6
+RID000399,Charles Baker,bike,Sharjah,University City,on_delivery,3.4
+RID000400,Jennifer Young,bicycle,Dubai,Dubai Marina,available,4.6
+RID000401,Kelly Steele,bike,Abu Dhabi,Tourist Club Area,offline,3.4
+RID000402,Charles Hutchinson,scooter,Sharjah,Al Taawun,on_delivery,4.4
+RID000403,Danielle Ward,car,Sharjah,Al Majaz,offline,4.2
+RID000404,Christopher Brown,car,Abu Dhabi,Khalifa City,offline,4.2
+RID000405,Timothy Jimenez,bike,Sharjah,Al Nahda,assigned,4.2
+RID000406,James Woods,bike,Abu Dhabi,Tourist Club Area,available,4.4
+RID000407,Kayla Kane,scooter,Abu Dhabi,Corniche,assigned,4.2
+RID000408,Diana Hebert,scooter,Dubai,Al Barsha,on_delivery,4.4
+RID000409,Emily Smith,bike,Sharjah,Al Qasimia,assigned,3.2
+RID000410,Ana Hall,scooter,Dubai,Mirdif,offline,4.1
+RID000411,Ana Foster,bike,Sharjah,Muwaileh,offline,4.9
+RID000412,Kellie Barnes,scooter,Dubai,Dubai Marina,offline,3.4
+RID000413,David White,car,Abu Dhabi,Corniche,available,3.4
+RID000414,Roger Hicks,scooter,Abu Dhabi,Tourist Club Area,assigned,3.2
+RID000415,Jose Perry,bicycle,Abu Dhabi,Khalifa City,assigned,3.9
+RID000416,Madison Jones,car,Abu Dhabi,Tourist Club Area,assigned,4.7
+RID000417,Brian Johnson,bike,Sharjah,Rolla,on_delivery,3.0
+RID000418,Melody Hall,bicycle,Abu Dhabi,Yas Island,available,4.1
+RID000419,Jeffrey Hernandez DDS,car,Dubai,Downtown Dubai,on_delivery,3.9
+RID000420,Chelsea Moore,bicycle,Sharjah,Al Majaz,on_delivery,3.8
+RID000421,Kayla Franco,car,Dubai,Deira,offline,3.7
+RID000422,Rachael Smith,bike,Sharjah,Al Taawun,assigned,4.7
+RID000423,Carol Miranda DDS,bike,Abu Dhabi,Khalifa City,offline,3.1
+RID000424,Robin Ellis,bicycle,Dubai,JLT,offline,4.2
+RID000425,Tami Dawson,scooter,Sharjah,Al Qasimia,offline,3.7
+RID000426,Johnny May,car,Abu Dhabi,Mussafah,assigned,4.6
+RID000427,April Trujillo,scooter,Abu Dhabi,Tourist Club Area,on_delivery,3.2
+RID000428,Wesley White,bicycle,Abu Dhabi,Corniche,on_delivery,4.5
+RID000429,Jeff Rangel,scooter,Dubai,Al Barsha,offline,3.7
+RID000430,Angela Cook,bicycle,Sharjah,Rolla,on_delivery,3.8
+RID000431,Brent Baldwin,bicycle,Dubai,Al Barsha,offline,3.0
+RID000432,Dr. Ashley Pope DDS,scooter,Abu Dhabi,Corniche,available,4.9
+RID000433,Rebecca Gonzales,bicycle,Abu Dhabi,Tourist Club Area,offline,4.6
+RID000434,Diana Cooper,scooter,Sharjah,Muwaileh,on_delivery,5.0
+RID000435,Lance Blair,bicycle,Dubai,Business Bay,offline,3.5
+RID000436,Gregory Stewart,scooter,Sharjah,Al Qasimia,assigned,4.2
+RID000437,Jeremy Pitts,bike,Abu Dhabi,Khalifa City,on_delivery,4.6
+RID000438,Aaron Gutierrez,bicycle,Dubai,JLT,on_delivery,4.0
+RID000439,Nicole Clarke,scooter,Sharjah,University City,on_delivery,3.7
+RID000440,Bradley Cordova,bike,Dubai,Bur Dubai,offline,3.5
+RID000441,Elizabeth Walker,scooter,Abu Dhabi,Yas Island,offline,3.3
+RID000442,Rebecca Cox,bike,Sharjah,Al Nahda,offline,3.9
+RID000443,Michael Adams,scooter,Dubai,Bur Dubai,available,4.3
+RID000444,Mrs. Jessica Allen,bicycle,Dubai,Dubai Silicon Oasis,assigned,3.0
+RID000445,Nathan Bush,car,Dubai,Downtown Dubai,offline,3.4
+RID000446,Steven Lang,car,Sharjah,Rolla,available,3.9
+RID000447,Angela Melendez,car,Dubai,Deira,assigned,3.5
+RID000448,Michael Diaz,car,Abu Dhabi,Al Reem Island,offline,4.0
+RID000449,David Stewart,scooter,Sharjah,Al Taawun,available,4.3
+RID000450,Daniel Webb,bike,Abu Dhabi,Mussafah,on_delivery,3.4
+RID000451,Robert Hudson,scooter,Sharjah,University City,on_delivery,3.5
+RID000452,Dr. Tiffany Anderson,scooter,Dubai,Dubai Silicon Oasis,available,4.4
+RID000453,Danny White,bicycle,Sharjah,Al Taawun,available,3.9
+RID000454,Marissa Medina,scooter,Dubai,Dubai Silicon Oasis,offline,3.4
+RID000455,Brenda Melendez,car,Dubai,Deira,offline,3.2
+RID000456,Christopher Moore,bike,Sharjah,Muwaileh,on_delivery,4.7
+RID000457,Miranda Collins,scooter,Abu Dhabi,Corniche,offline,4.2
+RID000458,Cody Porter,bike,Abu Dhabi,Khalifa City,assigned,3.7
+RID000459,Justin Cross,car,Dubai,Downtown Dubai,assigned,3.1
+RID000460,Thomas Hardin,bicycle,Dubai,JLT,assigned,4.5
+RID000461,Charles Tyler,scooter,Sharjah,University City,on_delivery,4.0
+RID000462,John Warner,bike,Abu Dhabi,Yas Island,available,4.4
+RID000463,Victor Kramer,bike,Sharjah,Al Nahda,offline,3.3
+RID000464,Stefanie Guerra,bicycle,Abu Dhabi,Tourist Club Area,assigned,3.5
+RID000465,Michael Walker,bicycle,Sharjah,University City,on_delivery,3.6
+RID000466,Ashley Roberts,bike,Dubai,Deira,available,5.0
+RID000467,Miranda Turner,bicycle,Abu Dhabi,Yas Island,offline,5.0
+RID000468,John Peterson,bike,Abu Dhabi,Al Reem Island,on_delivery,3.8
+RID000469,Mark Bates,scooter,Abu Dhabi,Corniche,assigned,4.4
+RID000470,Wendy Brooks,bicycle,Dubai,Deira,assigned,3.9
+RID000471,Pamela Jackson,bike,Dubai,JLT,offline,3.6
+RID000472,Alexandra Patterson,scooter,Dubai,Bur Dubai,on_delivery,3.4
+RID000473,Thomas Farrell,bicycle,Dubai,Dubai Silicon Oasis,offline,3.5
+RID000474,Jacob Hunt,scooter,Sharjah,Al Qasimia,assigned,4.0
+RID000475,Ronald Morgan,bike,Abu Dhabi,Khalifa City,on_delivery,3.5
+RID000476,Nicole Baldwin,bike,Dubai,Bur Dubai,on_delivery,4.4
+RID000477,Richard Rodriguez,bike,Abu Dhabi,Al Reem Island,offline,4.8
+RID000478,Olivia Burton,bike,Sharjah,Al Nahda,available,3.2
+RID000479,Brandon French,car,Dubai,Al Barsha,available,4.9
+RID000480,Katie Young,bike,Dubai,Dubai Silicon Oasis,assigned,3.6
+RID000481,Megan Harris,bicycle,Abu Dhabi,Al Reem Island,available,4.7
+RID000482,Erin Freeman,bicycle,Abu Dhabi,Yas Island,available,4.8
+RID000483,Patrick Mooney,car,Sharjah,Al Nahda,available,4.8
+RID000484,Matthew Sanchez,bike,Sharjah,Al Taawun,available,4.3
+RID000485,Peter Smith,bike,Abu Dhabi,Yas Island,on_delivery,4.0
+RID000486,Ryan Reed,bicycle,Dubai,Dubai Silicon Oasis,available,4.4
+RID000487,Jennifer Freeman,car,Abu Dhabi,Mussafah,assigned,3.9
+RID000488,Christian Raymond,scooter,Dubai,JLT,on_delivery,3.9
+RID000489,Michael Rodriguez,bicycle,Abu Dhabi,Khalifa City,on_delivery,4.5
+RID000490,Rodney Sharp,scooter,Sharjah,Al Taawun,offline,3.2
+RID000491,David Stephens,scooter,Sharjah,Al Nahda,on_delivery,4.3
+RID000492,Frank Poole,bicycle,Abu Dhabi,Mussafah,offline,3.8
+RID000493,Jeremiah Floyd,car,Sharjah,Al Majaz,available,4.7
+RID000494,Olivia Aguilar,car,Dubai,Jumeirah,on_delivery,4.6
+RID000495,Diane Gentry,scooter,Dubai,Jumeirah,offline,4.5
+RID000496,Margaret Walker,scooter,Abu Dhabi,Al Reem Island,on_delivery,3.9
+RID000497,Lisa Sosa,bike,Dubai,JLT,available,4.5
+RID000498,Amy Watkins,scooter,Abu Dhabi,Al Reem Island,assigned,4.9
+RID000499,James Campbell,scooter,Sharjah,Al Nahda,on_delivery,4.6
+RID000500,Molly Wagner,car,Sharjah,University City,on_delivery,3.8
+RID000501,Jennifer Humphrey,car,Abu Dhabi,Khalifa City,on_delivery,4.9
+RID000502,William Cole,car,Sharjah,University City,offline,3.7
+RID000503,Olivia Kramer MD,bicycle,Sharjah,Al Qasimia,available,4.3
+RID000504,Margaret Reilly MD,bike,Dubai,JLT,on_delivery,3.2
+RID000505,Lisa Page,bike,Sharjah,University City,assigned,3.4
+RID000506,Kristina Baldwin,car,Dubai,Deira,offline,4.0
+RID000507,Megan Conrad,car,Abu Dhabi,Khalifa City,offline,3.5
+RID000508,Brian Anthony,bicycle,Dubai,Dubai Marina,on_delivery,5.0
+RID000509,Travis Woods,scooter,Dubai,Business Bay,assigned,3.7
+RID000510,Brittany Osborne,bicycle,Dubai,Dubai Silicon Oasis,on_delivery,3.6
+RID000511,Vanessa Campbell,car,Sharjah,University City,offline,3.5
+RID000512,Jesus Castillo,bike,Sharjah,Al Taawun,available,3.9
+RID000513,Katrina Nelson,car,Abu Dhabi,Tourist Club Area,available,4.1
+RID000514,Jennifer Martin,bike,Abu Dhabi,Corniche,offline,3.5
+RID000515,Patrick Gonzalez,bike,Abu Dhabi,Tourist Club Area,available,3.5
+RID000516,Andrew Perez,scooter,Sharjah,Al Taawun,offline,4.7
+RID000517,Jeremy Carter,bicycle,Dubai,Dubai Silicon Oasis,on_delivery,3.4
+RID000518,David Smith,bike,Sharjah,Rolla,assigned,4.5
+RID000519,Patricia Vasquez,bicycle,Sharjah,Rolla,on_delivery,4.2
+RID000520,James Scott,car,Sharjah,Al Nahda,available,4.5
+RID000521,Manuel Wilson,bike,Dubai,JLT,assigned,3.5
+RID000522,Morgan Adams,scooter,Sharjah,Al Nahda,on_delivery,3.8
+RID000523,Michael Johnson,car,Abu Dhabi,Al Reem Island,assigned,3.1
+RID000524,Trevor Brown,bike,Sharjah,Al Taawun,offline,4.4
+RID000525,Nicholas Rangel,bicycle,Dubai,Dubai Marina,offline,4.2
+RID000526,Thomas Tanner,bike,Abu Dhabi,Yas Island,assigned,4.6
+RID000527,Michele Burns,bike,Sharjah,Al Taawun,offline,4.8
+RID000528,Tiffany Williams,car,Dubai,Downtown Dubai,offline,4.1
+RID000529,Donna Wells,bicycle,Abu Dhabi,Yas Island,offline,4.4
+RID000530,Edward Potter,scooter,Abu Dhabi,Mussafah,offline,4.6
+RID000531,Joshua Edwards,bicycle,Dubai,Dubai Marina,available,5.0
+RID000532,Patricia Marsh,car,Sharjah,Rolla,available,3.7
+RID000533,Martin Johnson,bike,Dubai,Bur Dubai,offline,4.9
+RID000534,Kevin Hernandez,scooter,Sharjah,Muwaileh,assigned,4.5
+RID000535,Edward Dixon,scooter,Abu Dhabi,Tourist Club Area,on_delivery,4.9
+RID000536,Christine Garza,bicycle,Abu Dhabi,Khalifa City,on_delivery,4.7
+RID000537,Traci Buck,scooter,Dubai,Business Bay,available,3.7
+RID000538,Joseph Davila,car,Dubai,Jumeirah,available,4.2
+RID000539,Alexander Simon,scooter,Dubai,Business Bay,on_delivery,3.8
+RID000540,Catherine Norton,scooter,Abu Dhabi,Tourist Club Area,offline,4.5
+RID000541,Tammy Snyder,scooter,Dubai,Al Barsha,assigned,4.6
+RID000542,Vanessa Romero,bicycle,Abu Dhabi,Al Reem Island,offline,4.1
+RID000543,Elizabeth Johnson MD,car,Sharjah,Al Majaz,available,3.3
+RID000544,Gabriela Hill,scooter,Dubai,Dubai Silicon Oasis,assigned,3.4
+RID000545,Carol Gilmore,bike,Abu Dhabi,Corniche,on_delivery,4.0
+RID000546,Julia Love,bicycle,Abu Dhabi,Tourist Club Area,on_delivery,4.1
+RID000547,Angela Jones,scooter,Abu Dhabi,Tourist Club Area,on_delivery,3.7
+RID000548,Robert Moore,bicycle,Sharjah,Al Majaz,offline,3.1
+RID000549,Frank Johnson,scooter,Abu Dhabi,Tourist Club Area,assigned,4.4
+RID000550,Rose Carter,bike,Sharjah,Al Nahda,on_delivery,3.7
+RID000551,William Mason,bicycle,Sharjah,Muwaileh,on_delivery,3.7
+RID000552,Richard Brown,bike,Abu Dhabi,Mussafah,offline,3.4
+RID000553,Miss Cynthia Johnson,bicycle,Abu Dhabi,Khalifa City,assigned,3.6
+RID000554,Jill Thompson,scooter,Dubai,Deira,available,3.2
+RID000555,Edward Harris,bicycle,Dubai,Dubai Marina,on_delivery,3.6
+RID000556,Thomas Page,scooter,Sharjah,University City,on_delivery,3.8
+RID000557,Brittany Brown,bicycle,Sharjah,Al Majaz,available,4.4
+RID000558,Carlos Graves,car,Dubai,Mirdif,available,4.3
+RID000559,Jean Chan,car,Sharjah,Muwaileh,offline,3.6
+RID000560,Ashley Newman,scooter,Abu Dhabi,Mussafah,available,4.6
+RID000561,Patricia Wright,car,Dubai,Deira,assigned,4.6
+RID000562,Harold Smith,bicycle,Sharjah,Al Qasimia,assigned,3.2
+RID000563,Stephen Walter,bike,Sharjah,Muwaileh,available,3.6
+RID000564,Brenda Fuller,car,Abu Dhabi,Corniche,offline,3.5
+RID000565,Lindsey Huff,car,Sharjah,Rolla,assigned,4.9
+RID000566,Jack Clements,car,Abu Dhabi,Mussafah,on_delivery,4.4
+RID000567,Charles Melton,bicycle,Abu Dhabi,Khalifa City,available,3.3
+RID000568,Cindy Johnson,scooter,Sharjah,University City,on_delivery,3.0
+RID000569,Jonathan Rocha,bike,Abu Dhabi,Al Reem Island,assigned,4.0
+RID000570,Nicole Simpson,car,Sharjah,Muwaileh,assigned,4.3
+RID000571,Karen Davis,car,Sharjah,Al Majaz,assigned,4.3
+RID000572,Thomas Collins,car,Dubai,Al Barsha,on_delivery,4.9
+RID000573,Mrs. Shannon Arroyo,bike,Sharjah,Al Majaz,assigned,4.3
+RID000574,Alison Cole,bicycle,Dubai,Dubai Marina,assigned,4.1
+RID000575,Cameron Forbes,bike,Abu Dhabi,Khalifa City,assigned,3.1
+RID000576,Steven Lane,bicycle,Abu Dhabi,Khalifa City,available,3.4
+RID000577,Allison Jackson,car,Abu Dhabi,Corniche,available,3.2
+RID000578,Jason Gonzalez,bicycle,Abu Dhabi,Mussafah,offline,4.6
+RID000579,Vanessa Chapman,bicycle,Sharjah,Rolla,on_delivery,4.7
+RID000580,Erin Lucas,bicycle,Dubai,Dubai Marina,assigned,4.6
+RID000581,Crystal Foster,bicycle,Dubai,Jumeirah,on_delivery,4.2
+RID000582,Jessica Finley,bicycle,Dubai,Deira,available,4.9
+RID000583,Dr. Brittany Johnson,bike,Dubai,Dubai Silicon Oasis,offline,4.8
+RID000584,Ryan Vargas,bike,Abu Dhabi,Mussafah,on_delivery,3.3
+RID000585,Lindsay Fisher,bicycle,Sharjah,Rolla,assigned,3.2
+RID000586,Wendy Robinson,bike,Abu Dhabi,Tourist Club Area,offline,4.6
+RID000587,Mrs. Victoria Nielsen,bike,Abu Dhabi,Al Reem Island,assigned,3.0
+RID000588,John Austin,scooter,Abu Dhabi,Corniche,available,3.7
+RID000589,Christina Wells,bicycle,Dubai,Mirdif,on_delivery,4.9
+RID000590,Tyler Michael,car,Dubai,Downtown Dubai,offline,4.9
+RID000591,Maxwell Barker,scooter,Sharjah,Al Nahda,assigned,3.1
+RID000592,Lori Torres,scooter,Abu Dhabi,Al Reem Island,available,3.1
+RID000593,Kevin Williams,car,Sharjah,Muwaileh,assigned,3.9
+RID000594,Sean Martin,car,Sharjah,University City,offline,3.2
+RID000595,Alex Figueroa,bike,Dubai,Deira,assigned,5.0
+RID000596,Christopher Boyd,scooter,Sharjah,Rolla,available,3.6
+RID000597,Amber Ellis,bicycle,Sharjah,University City,offline,3.8
+RID000598,Paula Owen,bike,Abu Dhabi,Khalifa City,offline,3.1
+RID000599,David Thornton,scooter,Dubai,Downtown Dubai,offline,3.1
+RID000600,Kristin Tran,car,Dubai,Business Bay,on_delivery,3.7
+RID000601,Dennis Rogers,car,Sharjah,Al Qasimia,available,3.4
+RID000602,Mr. Eric Barron,bicycle,Sharjah,Muwaileh,on_delivery,3.4
+RID000603,Matthew Barnes,bike,Dubai,Bur Dubai,available,4.1
+RID000604,Cynthia Carter,bicycle,Sharjah,Muwaileh,on_delivery,4.6
+RID000605,Steven Taylor,car,Abu Dhabi,Mussafah,on_delivery,5.0
+RID000606,Garrett Day,bicycle,Abu Dhabi,Tourist Club Area,available,4.3
+RID000607,Rhonda Pratt DDS,bike,Abu Dhabi,Khalifa City,on_delivery,4.3
+RID000608,Jeremy West,bicycle,Abu Dhabi,Yas Island,available,3.5
+RID000609,Christopher Reed,scooter,Sharjah,Rolla,available,3.2
+RID000610,Emily Watson MD,car,Abu Dhabi,Al Reem Island,available,4.1
+RID000611,Robert Gonzalez,scooter,Abu Dhabi,Khalifa City,available,4.7
+RID000612,Mark Johnston,car,Dubai,Mirdif,available,3.2
+RID000613,Brittany Adams,bicycle,Abu Dhabi,Mussafah,on_delivery,3.3
+RID000614,Kenneth Stone,car,Dubai,Bur Dubai,offline,4.3
+RID000615,Jennifer Hays,bike,Abu Dhabi,Mussafah,assigned,3.5
+RID000616,Brittney Thompson,car,Sharjah,Al Taawun,offline,3.3
+RID000617,Kristen Sloan,scooter,Abu Dhabi,Al Reem Island,assigned,4.4
+RID000618,Philip Hart,bicycle,Dubai,Mirdif,assigned,4.7
+RID000619,Christopher Brown,car,Abu Dhabi,Corniche,offline,3.4
+RID000620,Jennifer Garcia,scooter,Dubai,Dubai Silicon Oasis,assigned,4.0
+RID000621,Tony Lewis,car,Dubai,Downtown Dubai,assigned,4.5
+RID000622,Ryan Reed,car,Abu Dhabi,Corniche,offline,3.4
+RID000623,Anita Parker,bike,Sharjah,Al Nahda,on_delivery,3.6
+RID000624,Christopher Porter,car,Dubai,Mirdif,available,3.9
+RID000625,Vincent Fry,car,Dubai,Jumeirah,on_delivery,5.0
+RID000626,Caitlin Pratt,car,Dubai,Al Barsha,offline,4.4
+RID000627,Amy Bennett,scooter,Dubai,JLT,available,4.0
+RID000628,Andrea Sanders,scooter,Dubai,Al Barsha,on_delivery,3.7
+RID000629,Mitchell Sanders,bike,Dubai,Al Barsha,on_delivery,4.3
+RID000630,Derek Brandt,bike,Abu Dhabi,Mussafah,offline,3.4
+RID000631,Kurt Garner,bicycle,Dubai,Al Barsha,on_delivery,4.1
+RID000632,Sergio Hensley,bike,Sharjah,Rolla,assigned,3.5
+RID000633,Matthew Ward,bike,Dubai,Deira,assigned,4.8
+RID000634,Jeffery Lee,scooter,Sharjah,Al Majaz,on_delivery,3.3
+RID000635,Jose Dominguez,scooter,Dubai,Bur Dubai,available,3.4
+RID000636,Michael Franklin,bike,Dubai,Dubai Silicon Oasis,assigned,4.9
+RID000637,Mr. Jeff Melton DDS,scooter,Dubai,Bur Dubai,offline,4.6
+RID000638,Matthew Harris,car,Dubai,JLT,assigned,4.0
+RID000639,Zachary Arnold,car,Dubai,Mirdif,available,3.9
+RID000640,Nicole Hughes,scooter,Dubai,JLT,assigned,3.3
+RID000641,Becky Lester,car,Sharjah,Al Qasimia,offline,3.9
+RID000642,Matthew Cooper,car,Dubai,Dubai Marina,available,4.1
+RID000643,Melissa Clarke,bike,Abu Dhabi,Mussafah,offline,3.2
+RID000644,Clayton Medina,scooter,Abu Dhabi,Khalifa City,assigned,4.1
+RID000645,James Burns,bike,Sharjah,Al Nahda,on_delivery,4.4
+RID000646,Jessica Clark,scooter,Dubai,Dubai Silicon Oasis,available,3.9
+RID000647,Bradley Johnson,bike,Abu Dhabi,Khalifa City,assigned,4.5
+RID000648,Julian Ray,bike,Dubai,Business Bay,assigned,4.2
+RID000649,Alexander Caldwell,car,Sharjah,Al Majaz,assigned,5.0
+RID000650,Desiree Molina,scooter,Sharjah,Al Qasimia,offline,3.3
+RID000651,Dawn Smith,scooter,Abu Dhabi,Corniche,assigned,3.2
+RID000652,Edward Barker,car,Sharjah,Al Qasimia,offline,3.0
+RID000653,James Collins,car,Abu Dhabi,Corniche,offline,4.8
+RID000654,Rachael Reynolds,car,Sharjah,Rolla,assigned,4.6
+RID000655,Tyler Glass,scooter,Sharjah,Al Majaz,available,3.9
+RID000656,Michael Davis,bike,Dubai,Downtown Dubai,available,4.8
+RID000657,Tammy Jensen,bicycle,Dubai,Deira,on_delivery,3.7
+RID000658,Donna Garcia,scooter,Abu Dhabi,Corniche,on_delivery,3.3
+RID000659,Tara Wolfe,bike,Sharjah,University City,assigned,4.2
+RID000660,Mr. Michael Lawrence,bike,Abu Dhabi,Tourist Club Area,available,4.1
+RID000661,Felicia Fry,car,Abu Dhabi,Mussafah,assigned,3.4
+RID000662,Anthony Skinner,car,Sharjah,Al Taawun,assigned,3.7
+RID000663,Jamie Dudley,car,Dubai,Bur Dubai,assigned,4.0
+RID000664,Erika Miranda,bike,Dubai,Al Barsha,available,4.2
+RID000665,Jason Smith,scooter,Abu Dhabi,Yas Island,assigned,4.3
+RID000666,Jason Moreno,bicycle,Abu Dhabi,Khalifa City,assigned,4.0
+RID000667,Allen Nguyen,bicycle,Abu Dhabi,Tourist Club Area,assigned,3.2
+RID000668,Carrie Hunter,bike,Abu Dhabi,Tourist Club Area,assigned,3.5
+RID000669,Janet Murphy,scooter,Abu Dhabi,Tourist Club Area,offline,3.2
+RID000670,Steven Hill,bike,Sharjah,Al Majaz,assigned,4.4
+RID000671,Alexander Patel,bicycle,Dubai,Deira,available,4.7
+RID000672,Rebecca Hurley,car,Dubai,Deira,assigned,4.8
+RID000673,Adrian Richardson,car,Sharjah,Al Majaz,assigned,5.0
+RID000674,Laura Shields,car,Dubai,Dubai Marina,on_delivery,4.7
+RID000675,Daniel Rodriguez,bicycle,Dubai,Al Barsha,assigned,4.3
+RID000676,Seth Lee,car,Dubai,Deira,assigned,4.6
+RID000677,Holly Crawford,bike,Dubai,Mirdif,assigned,4.1
+RID000678,Antonio Salazar,scooter,Abu Dhabi,Yas Island,available,4.4
+RID000679,Paige Campbell,bicycle,Sharjah,Muwaileh,offline,3.2
+RID000680,William Wallace,bicycle,Abu Dhabi,Corniche,assigned,3.9
+RID000681,April Riley,bike,Dubai,Jumeirah,offline,3.8
+RID000682,Teresa Osborne,car,Abu Dhabi,Corniche,assigned,4.4
+RID000683,Mrs. Robin Bailey,car,Sharjah,Muwaileh,assigned,4.9
+RID000684,Adam Garza,car,Sharjah,Al Qasimia,assigned,4.0
+RID000685,Dawn Rocha,car,Abu Dhabi,Tourist Club Area,offline,4.4
+RID000686,Terry French,bicycle,Dubai,Mirdif,available,3.8
+RID000687,Thomas Sims,scooter,Dubai,Deira,offline,4.4
+RID000688,Meghan Wilson,car,Dubai,Downtown Dubai,assigned,4.8
+RID000689,Stephen Norris,bike,Abu Dhabi,Yas Island,offline,4.6
+RID000690,Christopher Rogers,bike,Dubai,Business Bay,offline,3.6
+RID000691,Abigail Wells,car,Abu Dhabi,Tourist Club Area,offline,4.1
+RID000692,Patty Mills,car,Dubai,Dubai Marina,on_delivery,3.1
+RID000693,Brittany Martinez,bicycle,Sharjah,Al Nahda,on_delivery,4.9
+RID000694,Lisa Lyons,car,Sharjah,Al Nahda,on_delivery,3.7
+RID000695,Brett Lin,scooter,Abu Dhabi,Corniche,offline,4.8
+RID000696,Lisa Cox,car,Abu Dhabi,Khalifa City,on_delivery,3.8
+RID000697,Derek Hardin,car,Abu Dhabi,Al Reem Island,on_delivery,4.2
+RID000698,Cody Hernandez,bicycle,Sharjah,University City,available,4.7
+RID000699,Jason Ballard,bike,Abu Dhabi,Mussafah,assigned,3.9
+RID000700,Jerome Johnson,bike,Abu Dhabi,Al Reem Island,available,3.1
+RID000701,Raymond Vargas,scooter,Dubai,Dubai Marina,available,3.4
+RID000702,Michael Ayala,car,Abu Dhabi,Khalifa City,assigned,3.1
+RID000703,Benjamin King,bicycle,Abu Dhabi,Yas Island,available,3.1
+RID000704,William Morales,bike,Abu Dhabi,Mussafah,on_delivery,5.0
+RID000705,Kyle Stevenson MD,bicycle,Abu Dhabi,Mussafah,available,4.5
+RID000706,Carl Richmond,car,Sharjah,Muwaileh,available,3.1
+RID000707,James Nichols,scooter,Dubai,Bur Dubai,assigned,3.2
+RID000708,Eric Smith,bike,Dubai,Dubai Silicon Oasis,assigned,3.4
+RID000709,Katie Lewis,bicycle,Sharjah,University City,on_delivery,4.0
+RID000710,Shelley Cisneros,bike,Dubai,Deira,on_delivery,3.7
+RID000711,Karen Hanson,car,Sharjah,University City,on_delivery,4.5
+RID000712,Michael Young,car,Abu Dhabi,Khalifa City,offline,3.5
+RID000713,Michael Murphy,bike,Abu Dhabi,Mussafah,available,3.6
+RID000714,Justin Richmond,bike,Abu Dhabi,Corniche,on_delivery,3.2
+RID000715,Caleb Moses,scooter,Abu Dhabi,Corniche,on_delivery,4.7
+RID000716,Christopher Gomez,bicycle,Abu Dhabi,Corniche,assigned,3.2
+RID000717,Danielle Rodriguez,scooter,Abu Dhabi,Khalifa City,available,3.1
+RID000718,Holly Hughes,bicycle,Sharjah,Rolla,assigned,4.6
+RID000719,Cynthia Levy,bicycle,Sharjah,Al Majaz,assigned,4.9
+RID000720,Michelle Arias,bike,Dubai,Jumeirah,assigned,3.8
+RID000721,Debra Eaton,scooter,Dubai,Jumeirah,offline,3.6
+RID000722,Sheila Nichols,bicycle,Dubai,Business Bay,available,4.2
+RID000723,Mary Morrison,bike,Sharjah,Al Majaz,assigned,4.8
+RID000724,Cameron Rogers,bike,Abu Dhabi,Tourist Club Area,available,3.9
+RID000725,Thomas Weaver,scooter,Abu Dhabi,Corniche,available,4.3
+RID000726,John Mills,car,Sharjah,Al Nahda,available,5.0
+RID000727,Emily Williamson,scooter,Dubai,Downtown Dubai,on_delivery,3.1
+RID000728,Erica Williams,car,Sharjah,Muwaileh,offline,3.2
+RID000729,Susan Marsh,car,Abu Dhabi,Khalifa City,on_delivery,4.2
+RID000730,Dr. Amy Green,car,Dubai,Mirdif,available,3.3
+RID000731,Stacy Reynolds,car,Dubai,Mirdif,on_delivery,3.9
+RID000732,Dennis Woods,car,Abu Dhabi,Yas Island,assigned,3.7
+RID000733,Emily Warren,car,Sharjah,Al Taawun,assigned,4.8
+RID000734,Elizabeth Suarez,bicycle,Dubai,Dubai Marina,on_delivery,3.3
+RID000735,Eric Ross,bicycle,Sharjah,Al Majaz,assigned,5.0
+RID000736,Mr. Jason Mendez Jr.,bike,Abu Dhabi,Al Reem Island,on_delivery,4.6
+RID000737,Abigail Schneider,bicycle,Dubai,Downtown Dubai,available,4.0
+RID000738,Jamie Ho,bicycle,Sharjah,Al Qasimia,available,3.4
+RID000739,Breanna Cannon,bike,Sharjah,Rolla,on_delivery,4.5
+RID000740,Debra Baker,scooter,Dubai,Downtown Dubai,on_delivery,4.9
+RID000741,Mr. Wyatt Fields,car,Sharjah,Rolla,on_delivery,4.4
+RID000742,Scott Mays,bicycle,Dubai,Downtown Dubai,offline,3.9
+RID000743,Andrew Dixon,bicycle,Dubai,JLT,offline,3.2
+RID000744,Timothy Garza,scooter,Sharjah,University City,offline,3.9
+RID000745,Kevin Perkins,scooter,Sharjah,Al Majaz,available,4.3
+RID000746,Scott Dorsey,bike,Abu Dhabi,Mussafah,assigned,3.0
+RID000747,Briana Wells,car,Abu Dhabi,Corniche,offline,3.3
+RID000748,Christine Wood,car,Abu Dhabi,Corniche,available,3.9
+RID000749,Alexander Garner,bike,Dubai,Al Barsha,assigned,4.6
+RID000750,John Wagner,scooter,Abu Dhabi,Tourist Club Area,on_delivery,4.9
+RID000751,Brandi Jensen,bicycle,Dubai,Downtown Dubai,offline,3.6
+RID000752,Stephanie West,bicycle,Abu Dhabi,Al Reem Island,offline,4.0
+RID000753,Kaitlin Richardson,bicycle,Dubai,Dubai Marina,offline,5.0
+RID000754,Miss Jamie Johnson,bicycle,Abu Dhabi,Mussafah,on_delivery,4.7
+RID000755,Brad Ellis,car,Abu Dhabi,Corniche,assigned,3.2
+RID000756,Nicole Bartlett,bike,Dubai,Deira,on_delivery,4.9
+RID000757,David Evans,bicycle,Dubai,Mirdif,offline,3.0
+RID000758,Rebecca Schultz,bicycle,Sharjah,Al Qasimia,assigned,3.1
+RID000759,James Lucas,bike,Dubai,Mirdif,available,3.7
+RID000760,Anthony Velasquez,bike,Abu Dhabi,Yas Island,available,3.6
+RID000761,Brandon Fisher,bike,Abu Dhabi,Al Reem Island,available,3.9
+RID000762,Marissa Rodriguez,bicycle,Sharjah,Al Nahda,on_delivery,4.3
+RID000763,Dawn Snow,car,Dubai,Business Bay,on_delivery,3.2
+RID000764,Sandra Hoffman,bicycle,Sharjah,University City,available,4.8
+RID000765,Barbara Brandt,bike,Abu Dhabi,Al Reem Island,on_delivery,3.8
+RID000766,Jose Henson,scooter,Sharjah,Al Qasimia,on_delivery,4.4
+RID000767,Joan West,car,Abu Dhabi,Tourist Club Area,offline,4.4
+RID000768,Brian Haas,car,Abu Dhabi,Al Reem Island,on_delivery,3.9
+RID000769,Daniel Walker,scooter,Sharjah,Al Qasimia,available,3.9
+RID000770,Albert Case,bicycle,Abu Dhabi,Al Reem Island,assigned,5.0
+RID000771,Nancy Norris,bicycle,Dubai,Al Barsha,on_delivery,5.0
+RID000772,Shannon Vasquez,bike,Abu Dhabi,Mussafah,assigned,4.6
+RID000773,Derek King,bicycle,Abu Dhabi,Tourist Club Area,available,4.2
+RID000774,Jeffrey Petersen,scooter,Dubai,Downtown Dubai,offline,4.3
+RID000775,Tyler Nichols,bicycle,Dubai,Mirdif,offline,5.0
+RID000776,Jenny Flores,car,Dubai,JLT,on_delivery,3.6
+RID000777,Haley Martinez,car,Abu Dhabi,Tourist Club Area,available,4.0
+RID000778,Erin Lynch,bicycle,Sharjah,Al Nahda,on_delivery,3.9
+RID000779,Adam Francis,bicycle,Dubai,Dubai Silicon Oasis,offline,4.9
+RID000780,Daniel Hoffman,bicycle,Sharjah,Muwaileh,assigned,3.8
+RID000781,Brittany Hayden,bicycle,Dubai,Bur Dubai,offline,4.3
+RID000782,Kathryn Rice,car,Sharjah,Al Qasimia,available,4.4
+RID000783,Emily Jackson,bicycle,Abu Dhabi,Khalifa City,available,4.4
+RID000784,Zachary Hernandez,car,Abu Dhabi,Yas Island,assigned,4.8
+RID000785,Timothy Steele,bicycle,Abu Dhabi,Tourist Club Area,available,4.6
+RID000786,Stacy Williams,car,Dubai,Al Barsha,on_delivery,3.2
+RID000787,Shane Brown,car,Dubai,Bur Dubai,available,4.8
+RID000788,Matthew Lopez,bike,Dubai,Deira,offline,3.3
+RID000789,Eric Simpson,bike,Abu Dhabi,Al Reem Island,on_delivery,3.6
+RID000790,Ms. Amy Rodriguez,bike,Dubai,Jumeirah,available,4.2
+RID000791,Pamela Phillips,scooter,Dubai,Dubai Silicon Oasis,assigned,4.0
+RID000792,Susan King,car,Abu Dhabi,Tourist Club Area,assigned,4.0
+RID000793,Barbara Whitaker,car,Dubai,JLT,on_delivery,3.8
+RID000794,Charles Blanchard,bike,Sharjah,Muwaileh,on_delivery,3.1
+RID000795,Robert Thornton,bicycle,Abu Dhabi,Mussafah,offline,4.4
+RID000796,Ashlee Davis,bike,Abu Dhabi,Al Reem Island,offline,4.8
+RID000797,Ryan Alvarado,bicycle,Dubai,Downtown Dubai,on_delivery,4.3
+RID000798,Lori Douglas,scooter,Sharjah,Rolla,assigned,3.9
+RID000799,Nichole Young,bike,Dubai,Business Bay,offline,3.8
+RID000800,Ruth Stone,scooter,Dubai,JLT,available,3.8
+RID000801,Kayla Leblanc,scooter,Abu Dhabi,Al Reem Island,available,4.0
+RID000802,Scott Hill,car,Sharjah,University City,available,3.8
+RID000803,David Duncan,bicycle,Abu Dhabi,Tourist Club Area,assigned,3.6
+RID000804,Tracy Payne,bicycle,Sharjah,Al Nahda,on_delivery,4.4
+RID000805,Jennifer Williams,scooter,Abu Dhabi,Khalifa City,offline,4.5
+RID000806,Frances Bailey,scooter,Sharjah,Rolla,on_delivery,4.3
+RID000807,Cynthia Johnson,scooter,Sharjah,Al Qasimia,available,4.3
+RID000808,Andrew Williams,bicycle,Sharjah,Al Nahda,on_delivery,4.9
+RID000809,Paul Vasquez,bike,Abu Dhabi,Al Reem Island,available,4.8
+RID000810,Mark Wilson,car,Sharjah,Al Taawun,offline,3.9
+RID000811,James Nelson,bike,Abu Dhabi,Mussafah,assigned,4.2
+RID000812,William Smith,car,Abu Dhabi,Corniche,available,3.3
+RID000813,Cody Shaw,bike,Abu Dhabi,Corniche,offline,3.9
+RID000814,Marcus Arnold,bike,Abu Dhabi,Mussafah,on_delivery,3.6
+RID000815,Tricia Ramirez,scooter,Sharjah,Al Taawun,available,4.9
+RID000816,Autumn Mata,scooter,Sharjah,Al Nahda,available,4.1
+RID000817,Patricia Rasmussen,car,Abu Dhabi,Yas Island,available,3.8
+RID000818,Pamela French,scooter,Dubai,JLT,on_delivery,3.0
+RID000819,Scott Brewer,car,Sharjah,Al Majaz,on_delivery,4.6
+RID000820,Matthew Bright,scooter,Sharjah,Muwaileh,assigned,3.6
+RID000821,Jessica Smith,scooter,Dubai,Business Bay,assigned,3.7
+RID000822,Kathy Daniels,bicycle,Abu Dhabi,Khalifa City,assigned,3.9
+RID000823,Robert Johnson,bicycle,Sharjah,Muwaileh,offline,4.9
+RID000824,Deborah Shah,bike,Abu Dhabi,Tourist Club Area,available,3.1
+RID000825,Christopher Brown,bike,Sharjah,Al Majaz,offline,4.8
+RID000826,Meghan King,scooter,Abu Dhabi,Tourist Club Area,assigned,4.6
+RID000827,April Robinson,car,Dubai,Jumeirah,on_delivery,3.7
+RID000828,Gabriella Scott,bicycle,Sharjah,Al Majaz,assigned,3.9
+RID000829,Jonathan Jefferson,scooter,Dubai,Downtown Dubai,available,4.1
+RID000830,Joshua Reid,scooter,Dubai,Al Barsha,assigned,4.1
+RID000831,Valerie Roberts,scooter,Abu Dhabi,Corniche,assigned,3.6
+RID000832,Jenny Thomas,scooter,Dubai,Mirdif,on_delivery,3.3
+RID000833,Bobby Parks,bike,Dubai,JLT,available,4.6
+RID000834,Devin Ryan,scooter,Abu Dhabi,Mussafah,available,4.1
+RID000835,Joshua Donovan,bicycle,Sharjah,Muwaileh,assigned,3.5
+RID000836,Susan Johnson,scooter,Sharjah,Al Nahda,assigned,3.4
+RID000837,Danny Valenzuela,bicycle,Abu Dhabi,Mussafah,assigned,4.4
+RID000838,Pamela Howard,scooter,Abu Dhabi,Al Reem Island,assigned,4.6
+RID000839,Anna Pacheco,bicycle,Dubai,Dubai Marina,assigned,3.2
+RID000840,Robert Scott,bike,Abu Dhabi,Al Reem Island,offline,3.6
+RID000841,Stephanie Mathews,bicycle,Abu Dhabi,Al Reem Island,on_delivery,3.7
+RID000842,Mr. Eric Smith,scooter,Abu Dhabi,Tourist Club Area,available,4.5
+RID000843,Anthony Bennett,scooter,Dubai,Jumeirah,offline,4.1
+RID000844,Gregory Lang,bike,Sharjah,Al Majaz,offline,4.9
+RID000845,Steven Mendoza,scooter,Sharjah,Muwaileh,available,4.4
+RID000846,Ms. Linda Murphy,car,Dubai,Dubai Marina,assigned,3.8
+RID000847,Gloria Thomas,bicycle,Abu Dhabi,Tourist Club Area,offline,4.5
+RID000848,James Taylor,scooter,Abu Dhabi,Mussafah,on_delivery,4.3
+RID000849,Penny Dixon,bike,Abu Dhabi,Al Reem Island,available,4.8
+RID000850,Caleb Sweeney,bike,Sharjah,Al Nahda,assigned,3.5
+RID000851,William Kennedy,bike,Abu Dhabi,Tourist Club Area,offline,3.7
+RID000852,Alexandra Turner,bicycle,Sharjah,Muwaileh,available,3.0
+RID000853,William Silva,car,Abu Dhabi,Khalifa City,on_delivery,4.0
+RID000854,James Jennings,bicycle,Abu Dhabi,Corniche,offline,3.5
+RID000855,Dylan Wilson,scooter,Sharjah,Al Majaz,assigned,3.2
+RID000856,Timothy Savage,bike,Dubai,Deira,assigned,3.2
+RID000857,Emily Ashley,scooter,Abu Dhabi,Al Reem Island,available,3.5
+RID000858,Taylor Miller,car,Abu Dhabi,Corniche,available,4.8
+RID000859,Mr. Michael Herrera,scooter,Sharjah,Rolla,on_delivery,4.5
+RID000860,Omar Barrett,car,Sharjah,Rolla,assigned,4.0
+RID000861,Jennifer Clark,bike,Abu Dhabi,Tourist Club Area,assigned,3.4
+RID000862,Rachel Carter,bike,Abu Dhabi,Khalifa City,assigned,4.6
+RID000863,William Kramer,scooter,Sharjah,University City,offline,3.0
+RID000864,Luis Hicks,bicycle,Abu Dhabi,Mussafah,offline,3.5
+RID000865,Anthony Morgan,bicycle,Dubai,Jumeirah,available,4.8
+RID000866,Hannah Leach,bike,Dubai,Downtown Dubai,assigned,4.2
+RID000867,Dawn Simon,bicycle,Dubai,Downtown Dubai,on_delivery,3.8
+RID000868,Jose Livingston,scooter,Dubai,Dubai Silicon Oasis,offline,3.5
+RID000869,Michael Hickman,car,Dubai,JLT,available,3.8
+RID000870,Paul Henderson,scooter,Dubai,Deira,on_delivery,3.9
+RID000871,Paul Baxter,bicycle,Sharjah,Muwaileh,available,3.6
+RID000872,Lindsey Velazquez,bicycle,Sharjah,Rolla,assigned,3.5
+RID000873,Lisa Evans,scooter,Dubai,Deira,on_delivery,4.7
+RID000874,Jasmine Sanchez,car,Abu Dhabi,Yas Island,assigned,4.9
+RID000875,Alexis Hernandez,car,Abu Dhabi,Yas Island,on_delivery,3.1
+RID000876,Penny Castro,bike,Abu Dhabi,Khalifa City,on_delivery,3.2
+RID000877,Sarah Brown,bike,Abu Dhabi,Tourist Club Area,assigned,3.5
+RID000878,Dr. Amber Bruce,bike,Dubai,JLT,assigned,3.9
+RID000879,Brittany Day,scooter,Abu Dhabi,Corniche,assigned,4.3
+RID000880,Justin Martinez,bike,Sharjah,Al Qasimia,on_delivery,4.3
+RID000881,Tammy Sloan,bicycle,Sharjah,Al Majaz,assigned,4.0
+RID000882,Colleen Wong,bicycle,Abu Dhabi,Tourist Club Area,on_delivery,4.7
+RID000883,Miranda Campbell,bicycle,Abu Dhabi,Tourist Club Area,offline,4.7
+RID000884,Cory Knapp,bike,Abu Dhabi,Mussafah,assigned,4.2
+RID000885,Travis Fisher,scooter,Dubai,JLT,on_delivery,3.3
+RID000886,Michael Levine,scooter,Sharjah,Al Majaz,available,3.3
+RID000887,Yvonne Lopez,bicycle,Sharjah,Al Majaz,available,4.0
+RID000888,Nichole Fitzpatrick,car,Sharjah,Al Majaz,assigned,4.0
+RID000889,Donald Donaldson,bike,Abu Dhabi,Khalifa City,assigned,3.4
+RID000890,Steven James,car,Abu Dhabi,Tourist Club Area,assigned,4.6
+RID000891,Joan Howell,bicycle,Sharjah,Al Nahda,offline,3.4
+RID000892,Brittany Perez,bike,Sharjah,Al Qasimia,on_delivery,4.8
+RID000893,Stephen Ryan,bicycle,Sharjah,Al Taawun,on_delivery,4.4
+RID000894,Chad Kaufman,bike,Dubai,Al Barsha,assigned,5.0
+RID000895,Sabrina Stokes,car,Abu Dhabi,Corniche,on_delivery,4.9
+RID000896,William Callahan,bike,Sharjah,Al Nahda,offline,4.2
+RID000897,Eric White,car,Abu Dhabi,Khalifa City,available,4.5
+RID000898,Teresa Moore,car,Sharjah,Rolla,on_delivery,4.6
+RID000899,Anna Gibson,bike,Sharjah,University City,on_delivery,4.4
+RID000900,Deanna Cortez,bicycle,Abu Dhabi,Tourist Club Area,on_delivery,4.8
+RID000901,Erin King,car,Dubai,Mirdif,assigned,3.6
+RID000902,Frank Davis,scooter,Abu Dhabi,Khalifa City,available,3.2
+RID000903,Kelly Rogers,car,Sharjah,Al Taawun,assigned,4.7
+RID000904,Brandon Robinson II,bike,Abu Dhabi,Corniche,available,3.9
+RID000905,Kristie Barrett,scooter,Dubai,JLT,available,3.1
+RID000906,Robert Griffin,bicycle,Sharjah,Al Qasimia,available,4.8
+RID000907,Kaitlyn Charles,bike,Dubai,Downtown Dubai,available,3.1
+RID000908,Matthew Burgess,bike,Dubai,Mirdif,available,3.8
+RID000909,Samuel Hart,car,Dubai,Jumeirah,assigned,4.3
+RID000910,Blake Merritt,bicycle,Abu Dhabi,Mussafah,available,4.7
+RID000911,Kevin Smith,scooter,Abu Dhabi,Yas Island,assigned,4.2
+RID000912,Martha Thomas,bike,Abu Dhabi,Corniche,offline,3.5
+RID000913,Samantha Long,scooter,Dubai,JLT,available,4.0
+RID000914,Joseph Beck,bicycle,Dubai,Mirdif,offline,3.8
+RID000915,Valerie Buchanan,car,Sharjah,Al Taawun,offline,3.8
+RID000916,Daniel Sullivan,bicycle,Abu Dhabi,Corniche,assigned,3.4
+RID000917,Michael Stevenson,bike,Dubai,Jumeirah,available,4.4
+RID000918,Michelle Welch,bicycle,Sharjah,Al Taawun,assigned,3.0
+RID000919,Joshua Rose,bike,Dubai,Mirdif,assigned,3.1
+RID000920,Andrew Nash,car,Dubai,Al Barsha,on_delivery,3.8
+RID000921,Derrick Williams,bicycle,Dubai,Bur Dubai,assigned,3.9
+RID000922,Kristy Porter,scooter,Dubai,Jumeirah,assigned,4.5
+RID000923,Roger Rivera,bike,Abu Dhabi,Al Reem Island,available,4.3
+RID000924,Sara Mcdowell,scooter,Sharjah,Al Qasimia,offline,3.0
+RID000925,Ryan Salazar,scooter,Abu Dhabi,Yas Island,offline,4.8
+RID000926,Lydia Ramos,bike,Abu Dhabi,Corniche,offline,3.2
+RID000927,Jennifer Lewis,bicycle,Abu Dhabi,Mussafah,on_delivery,4.0
+RID000928,Alan Parks,bicycle,Abu Dhabi,Corniche,available,3.8
+RID000929,Theresa Johnson,scooter,Abu Dhabi,Tourist Club Area,assigned,3.5
+RID000930,Jessica Manning,car,Dubai,Jumeirah,offline,3.8
+RID000931,Lisa Maldonado,bike,Sharjah,Al Majaz,assigned,4.6
+RID000932,Lauren Chavez,bike,Sharjah,Rolla,assigned,4.9
+RID000933,Donald Lindsey,scooter,Abu Dhabi,Khalifa City,assigned,5.0
+RID000934,Kristi Brooks,scooter,Dubai,JLT,available,4.2
+RID000935,Mrs. Kristen Fisher,bicycle,Sharjah,Muwaileh,offline,3.0
+RID000936,Dana Simpson,bicycle,Abu Dhabi,Tourist Club Area,on_delivery,4.1
+RID000937,Joshua Kirby,bike,Abu Dhabi,Mussafah,on_delivery,3.8
+RID000938,Shelly Chase,bike,Dubai,Mirdif,assigned,3.5
+RID000939,Daniel Owen,bike,Sharjah,Al Taawun,assigned,4.4
+RID000940,Andrew Harper,bike,Abu Dhabi,Mussafah,offline,3.7
+RID000941,Chelsea Erickson,bike,Dubai,Business Bay,assigned,4.1
+RID000942,Jonathan Underwood,car,Dubai,Dubai Silicon Oasis,available,4.1
+RID000943,Michelle Richmond,bike,Abu Dhabi,Al Reem Island,offline,4.3
+RID000944,Janet Brooks,car,Abu Dhabi,Khalifa City,offline,3.9
+RID000945,Brooke Gardner,bike,Sharjah,Al Nahda,offline,4.7
+RID000946,Erica Miller,bicycle,Sharjah,Rolla,on_delivery,3.6
+RID000947,Alexandria Brewer,car,Dubai,Bur Dubai,assigned,4.9
+RID000948,Omar Perkins,bike,Abu Dhabi,Corniche,offline,3.3
+RID000949,Julie Parker,bike,Abu Dhabi,Tourist Club Area,on_delivery,3.9
+RID000950,Jennifer Peck,bike,Abu Dhabi,Mussafah,assigned,4.3
+RID000951,Keith Rogers,bike,Sharjah,Al Nahda,assigned,3.3
+RID000952,Tracy Hodges,bicycle,Sharjah,University City,on_delivery,4.7
+RID000953,Heather Bell,scooter,Sharjah,Al Majaz,assigned,4.3
+RID000954,Robert Oneill,scooter,Sharjah,Al Qasimia,on_delivery,3.7
+RID000955,Laura Montoya,scooter,Abu Dhabi,Mussafah,assigned,4.1
+RID000956,Edward Hinton,bike,Sharjah,Al Majaz,on_delivery,3.5
+RID000957,Billy Smith,bicycle,Dubai,Bur Dubai,offline,3.0
+RID000958,Jennifer Johnson,bicycle,Sharjah,Muwaileh,offline,4.3
+RID000959,Elizabeth Martin,scooter,Sharjah,Muwaileh,offline,5.0
+RID000960,Justin Grant,bike,Sharjah,Al Qasimia,on_delivery,3.7
+RID000961,Robert Graham,scooter,Abu Dhabi,Khalifa City,available,4.8
+RID000962,Cody Patel,bicycle,Dubai,Dubai Marina,offline,4.2
+RID000963,Amanda Wheeler,bicycle,Sharjah,Al Taawun,available,4.3
+RID000964,Mr. Robert Mullins,bicycle,Sharjah,Al Taawun,offline,3.8
+RID000965,Angelica Marquez,car,Abu Dhabi,Mussafah,assigned,3.4
+RID000966,Angela Henderson,scooter,Dubai,JLT,available,3.4
+RID000967,Joseph Grant,scooter,Dubai,Bur Dubai,offline,4.2
+RID000968,Kristen Collins,car,Abu Dhabi,Tourist Club Area,available,4.6
+RID000969,Joanna Burch,scooter,Abu Dhabi,Corniche,assigned,4.4
+RID000970,Michael Ochoa,scooter,Abu Dhabi,Tourist Club Area,on_delivery,4.9
+RID000971,Susan Hall,bicycle,Sharjah,University City,offline,3.5
+RID000972,Monica Cochran,bike,Dubai,Business Bay,offline,4.4
+RID000973,Shane Paul,bike,Sharjah,University City,available,4.5
+RID000974,Michael Bush,bicycle,Dubai,Downtown Dubai,on_delivery,3.0
+RID000975,Nicholas Duarte,car,Abu Dhabi,Mussafah,available,3.6
+RID000976,Andrew Lambert,bicycle,Dubai,Dubai Silicon Oasis,on_delivery,4.2
+RID000977,Laura Shaw,bike,Dubai,Deira,offline,4.1
+RID000978,Darrell Jones,bicycle,Sharjah,Al Qasimia,on_delivery,3.0
+RID000979,Peter Black,bike,Sharjah,Al Nahda,offline,3.9
+RID000980,Emily Deleon,bike,Sharjah,Al Majaz,offline,4.0
+RID000981,Amanda Whitney,car,Abu Dhabi,Mussafah,offline,3.6
+RID000982,Cody Fischer,bicycle,Sharjah,Rolla,offline,3.0
+RID000983,Walter Spears,car,Dubai,Bur Dubai,assigned,4.9
+RID000984,Logan Rodriguez,bicycle,Dubai,Downtown Dubai,available,3.6
+RID000985,Dylan Young,scooter,Abu Dhabi,Yas Island,assigned,3.9
+RID000986,Angela Spencer,bicycle,Sharjah,Al Nahda,on_delivery,3.5
+RID000987,Rebecca Gutierrez,bike,Abu Dhabi,Al Reem Island,offline,3.6
+RID000988,Nicole Pope,scooter,Dubai,Bur Dubai,offline,4.3
+RID000989,Matthew Martinez,scooter,Dubai,Dubai Marina,available,4.7
+RID000990,Christina Krause,bike,Dubai,Deira,available,4.3
+RID000991,Andre Lee,scooter,Dubai,Jumeirah,available,3.1
+RID000992,Derek Lee,bicycle,Dubai,JLT,assigned,4.3
+RID000993,Jonathan Price,bicycle,Sharjah,University City,on_delivery,3.3
+RID000994,Richard Ball,bike,Abu Dhabi,Khalifa City,available,3.2
+RID000995,Diana Jenkins,car,Sharjah,Al Taawun,offline,4.4
+RID000996,Amy Martinez,bicycle,Dubai,Dubai Marina,available,3.9
+RID000997,Heather Sanchez,bicycle,Dubai,Downtown Dubai,offline,4.4
+RID000998,Wendy Newman,car,Sharjah,Al Majaz,assigned,4.2
+RID000999,Robin Petersen,bike,Abu Dhabi,Al Reem Island,assigned,3.6
+RID001000,Jerry Cox,bike,Dubai,Mirdif,on_delivery,4.2

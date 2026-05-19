@@ -1,0 +1,501 @@
+restaurant_id,restaurant_name,cuisine_type,city,area,rating,average_prep_time_minutes,is_active
+REST00001,"Patrick, Cantrell and Johnson Pizza",Pizza,Sharjah,Al Taawun,4.4,45,True
+REST00002,Logan-Welch Lebanese,Lebanese,Sharjah,Rolla,4.3,42,True
+REST00003,Estrada Group Chinese,Chinese,Abu Dhabi,Mussafah,4.8,24,True
+REST00004,Bowen-Neal Mexican,Mexican,Abu Dhabi,Khalifa City,3.6,25,True
+REST00005,Vance Group Turkish,Turkish,Sharjah,Al Nahda,4.0,23,True
+REST00006,Cervantes and Sons Indian,Indian,Dubai,Jumeirah,4.3,26,True
+REST00007,Hooper PLC Indian,Indian,Abu Dhabi,Al Reem Island,3.9,13,True
+REST00008,"Daniels, Collier and Torres Arabic",Arabic,Abu Dhabi,Tourist Club Area,4.2,14,True
+REST00009,Willis-Owens Lebanese,Lebanese,Dubai,Bur Dubai,4.2,32,True
+REST00010,Miller Inc Burgers,Burgers,Dubai,Dubai Marina,4.8,13,True
+REST00011,Myers Group Thai,Thai,Dubai,Dubai Marina,4.0,40,True
+REST00012,Gallagher-Cervantes Chinese,Chinese,Sharjah,University City,4.6,31,True
+REST00013,"Moreno, Hill and Arnold Burgers",Burgers,Abu Dhabi,Mussafah,3.3,17,True
+REST00014,"Welch, Davis and Huang Burgers",Burgers,Sharjah,Al Majaz,3.1,15,True
+REST00015,"Walker, Baker and Wright Healthy",Healthy,Abu Dhabi,Corniche,3.9,17,True
+REST00016,Mosley-Barker Indian,Indian,Abu Dhabi,Mussafah,3.2,35,True
+REST00017,"Holloway, Davis and Nunez Italian",Italian,Dubai,Jumeirah,3.9,44,True
+REST00018,Bass LLC Arabic,Arabic,Abu Dhabi,Yas Island,3.8,34,True
+REST00019,Mendoza and Sons Pizza,Pizza,Sharjah,Al Majaz,4.5,34,True
+REST00020,"Brown, Charles and Lopez Mexican",Mexican,Dubai,Mirdif,3.2,43,False
+REST00021,Smith Inc Indian,Indian,Dubai,JLT,3.3,18,True
+REST00022,Lambert and Sons Pizza,Pizza,Abu Dhabi,Yas Island,4.2,24,True
+REST00023,"Lewis, Kemp and Gilbert Turkish",Turkish,Dubai,Bur Dubai,4.0,14,True
+REST00024,Morrison LLC Thai,Thai,Abu Dhabi,Mussafah,4.7,18,True
+REST00025,Pham-Hale Italian,Italian,Sharjah,Al Nahda,3.8,21,True
+REST00026,Smith and Sons Mexican,Mexican,Sharjah,Al Taawun,3.9,27,False
+REST00027,Kelly Group Turkish,Turkish,Sharjah,Muwaileh,4.6,13,False
+REST00028,"Bush, Bishop and Hernandez Mexican",Mexican,Sharjah,Muwaileh,4.4,36,True
+REST00029,Smith-Jones Pizza,Pizza,Dubai,Jumeirah,4.3,28,True
+REST00030,Gonzalez-Weaver Turkish,Turkish,Dubai,Al Barsha,3.1,26,True
+REST00031,Sanchez Inc Desserts,Desserts,Dubai,Dubai Silicon Oasis,4.5,23,True
+REST00032,Allen PLC Pizza,Pizza,Sharjah,Al Qasimia,4.0,44,True
+REST00033,"Beasley, Caldwell and Reid Burgers",Burgers,Abu Dhabi,Al Reem Island,3.5,45,True
+REST00034,Walters-Hernandez Healthy,Healthy,Sharjah,Al Qasimia,4.4,24,True
+REST00035,Robinson Group Lebanese,Lebanese,Abu Dhabi,Corniche,4.2,30,True
+REST00036,"Mejia, Benson and Bennett Indian",Indian,Sharjah,Al Nahda,3.6,31,True
+REST00037,Rodriguez Group Arabic,Arabic,Sharjah,Al Taawun,4.9,11,True
+REST00038,Grant Group Burgers,Burgers,Sharjah,Muwaileh,4.2,27,True
+REST00039,Johns-Morris Thai,Thai,Sharjah,Al Majaz,4.0,44,True
+REST00040,Howell-Rich Turkish,Turkish,Dubai,Business Bay,3.0,37,True
+REST00041,Page-Stevens Healthy,Healthy,Dubai,Jumeirah,3.5,14,True
+REST00042,Wilkins-Hill Turkish,Turkish,Abu Dhabi,Corniche,3.7,45,True
+REST00043,Ward-Harvey Chinese,Chinese,Abu Dhabi,Tourist Club Area,3.2,37,True
+REST00044,Burns-Noble Mexican,Mexican,Sharjah,Al Taawun,3.0,17,True
+REST00045,Wallace Inc Lebanese,Lebanese,Abu Dhabi,Al Reem Island,4.4,40,True
+REST00046,"Collins, Williams and Wong Thai",Thai,Sharjah,University City,4.5,39,True
+REST00047,Cortez Ltd Chinese,Chinese,Sharjah,Al Nahda,3.6,37,True
+REST00048,Richardson-Johnson Arabic,Arabic,Dubai,JLT,4.7,29,True
+REST00049,"Thompson, Robinson and Coleman Burgers",Burgers,Dubai,JLT,4.0,12,True
+REST00050,"Dunn, Diaz and Hendricks Mexican",Mexican,Dubai,Bur Dubai,3.1,23,True
+REST00051,"Conrad, Dyer and Martinez Indian",Indian,Sharjah,Al Qasimia,4.8,24,True
+REST00052,"Wood, Wagner and Reed Burgers",Burgers,Abu Dhabi,Mussafah,4.5,42,False
+REST00053,"Sawyer, Kim and Guerrero Italian",Italian,Dubai,Jumeirah,4.3,32,True
+REST00054,"Taylor, Garcia and Alexander Thai",Thai,Dubai,Deira,3.2,27,True
+REST00055,"Stephens, Padilla and Evans Arabic",Arabic,Abu Dhabi,Mussafah,3.6,26,True
+REST00056,Miller Group Thai,Thai,Dubai,Deira,3.9,24,False
+REST00057,Macdonald-Hill Lebanese,Lebanese,Dubai,Jumeirah,3.0,23,True
+REST00058,"Mahoney, Foster and Bennett Burgers",Burgers,Sharjah,Muwaileh,4.1,29,True
+REST00059,"Miller, Chang and White Mexican",Mexican,Sharjah,Al Majaz,4.6,17,True
+REST00060,Edwards-Gates Healthy,Healthy,Dubai,Deira,4.1,17,True
+REST00061,Scott-Mendoza Turkish,Turkish,Abu Dhabi,Corniche,4.8,24,True
+REST00062,Romero Group Lebanese,Lebanese,Sharjah,University City,3.2,23,True
+REST00063,"Griffin, Martin and Mckinney Lebanese",Lebanese,Abu Dhabi,Yas Island,4.4,35,True
+REST00064,"Johnson, Benson and Michael Pizza",Pizza,Sharjah,University City,3.4,27,True
+REST00065,Young Inc Indian,Indian,Abu Dhabi,Yas Island,4.8,28,True
+REST00066,Howard-Chambers Desserts,Desserts,Sharjah,University City,4.3,43,True
+REST00067,Cook-Gutierrez Mexican,Mexican,Sharjah,Al Qasimia,3.5,37,True
+REST00068,"Barron, Hernandez and Barnes Healthy",Healthy,Sharjah,Al Qasimia,3.7,38,True
+REST00069,Cunningham PLC Thai,Thai,Dubai,Bur Dubai,3.7,42,True
+REST00070,"Butler, Miller and Jones Mexican",Mexican,Dubai,JLT,4.5,35,True
+REST00071,Shields-Randall Italian,Italian,Sharjah,Muwaileh,3.2,39,True
+REST00072,"Baker, Combs and Perez Lebanese",Lebanese,Dubai,Al Barsha,3.5,28,True
+REST00073,Jimenez-Moore Lebanese,Lebanese,Abu Dhabi,Al Reem Island,4.9,27,True
+REST00074,"Frederick, Ross and Green Turkish",Turkish,Abu Dhabi,Yas Island,4.2,27,True
+REST00075,Moon PLC Healthy,Healthy,Abu Dhabi,Mussafah,3.1,24,True
+REST00076,"Martinez, Blackburn and White Pizza",Pizza,Sharjah,Al Nahda,4.5,13,True
+REST00077,"Johnson, Strong and Bush Arabic",Arabic,Abu Dhabi,Corniche,4.6,29,False
+REST00078,Anderson-Werner Indian,Indian,Sharjah,Al Majaz,4.7,28,True
+REST00079,"Rocha, Schwartz and Thomas Chinese",Chinese,Sharjah,Al Taawun,4.0,13,True
+REST00080,"Williams, Lee and Smith Healthy",Healthy,Abu Dhabi,Corniche,4.6,30,True
+REST00081,"Schwartz, Ramos and Morris Desserts",Desserts,Dubai,Mirdif,4.5,18,True
+REST00082,Hensley-Mason Healthy,Healthy,Sharjah,Al Majaz,3.9,26,True
+REST00083,Alexander LLC Desserts,Desserts,Sharjah,University City,5.0,18,False
+REST00084,Rodriguez Inc Thai,Thai,Dubai,Al Barsha,3.4,43,True
+REST00085,Pope Inc Healthy,Healthy,Dubai,Jumeirah,5.0,34,True
+REST00086,Davis-Jimenez Chinese,Chinese,Sharjah,Al Taawun,4.3,21,False
+REST00087,Reeves Group Italian,Italian,Sharjah,Al Nahda,3.1,24,True
+REST00088,Crawford-Smith Arabic,Arabic,Dubai,Jumeirah,3.6,38,True
+REST00089,Allison and Sons Pizza,Pizza,Abu Dhabi,Al Reem Island,3.4,24,True
+REST00090,"Sandoval, Shepard and Wright Pizza",Pizza,Abu Dhabi,Corniche,4.3,39,True
+REST00091,Navarro-Rivera Thai,Thai,Abu Dhabi,Khalifa City,3.2,34,True
+REST00092,"Le, Rodriguez and Hickman Lebanese",Lebanese,Dubai,Business Bay,3.0,20,True
+REST00093,"Bell, Ruiz and Diaz Healthy",Healthy,Abu Dhabi,Yas Island,3.6,18,True
+REST00094,Shaw Inc Italian,Italian,Sharjah,University City,4.1,11,True
+REST00095,"Hardy, Medina and Tran Arabic",Arabic,Abu Dhabi,Al Reem Island,3.0,16,True
+REST00096,Meyers Group Mexican,Mexican,Dubai,Bur Dubai,4.4,25,True
+REST00097,Johnson Inc Mexican,Mexican,Sharjah,Al Majaz,5.0,26,True
+REST00098,Castillo and Sons Indian,Indian,Abu Dhabi,Tourist Club Area,3.9,42,True
+REST00099,Bryan-Rice Italian,Italian,Sharjah,Rolla,3.7,22,True
+REST00100,Taylor Ltd Desserts,Desserts,Dubai,Mirdif,3.5,34,True
+REST00101,"Spears, Morales and Mcneil Arabic",Arabic,Abu Dhabi,Al Reem Island,4.5,13,True
+REST00102,Watts and Sons Italian,Italian,Sharjah,Al Qasimia,3.2,43,True
+REST00103,"Bowman, Edwards and Moyer Turkish",Turkish,Sharjah,Muwaileh,4.1,15,True
+REST00104,Smith LLC Chinese,Chinese,Sharjah,Muwaileh,4.9,29,False
+REST00105,"Carr, Mcdonald and Martin Chinese",Chinese,Dubai,Al Barsha,4.4,32,True
+REST00106,"Brooks, Kelly and Morgan Desserts",Desserts,Dubai,Jumeirah,4.3,24,True
+REST00107,Williams-Thompson Mexican,Mexican,Sharjah,Rolla,4.9,32,True
+REST00108,Baxter Ltd Mexican,Mexican,Dubai,Dubai Marina,3.4,34,True
+REST00109,Daniels Ltd Lebanese,Lebanese,Dubai,Dubai Silicon Oasis,4.7,24,True
+REST00110,Wheeler-Hernandez Desserts,Desserts,Abu Dhabi,Khalifa City,4.9,13,False
+REST00111,White-Shields Chinese,Chinese,Sharjah,Al Qasimia,4.6,29,True
+REST00112,"Gordon, Mueller and Jones Arabic",Arabic,Dubai,JLT,4.8,22,True
+REST00113,Hernandez-Odonnell Healthy,Healthy,Dubai,Al Barsha,4.9,12,True
+REST00114,Herman-Jacobs Turkish,Turkish,Sharjah,University City,4.3,44,True
+REST00115,Chavez-Nelson Healthy,Healthy,Dubai,Dubai Silicon Oasis,4.9,19,True
+REST00116,Owens-Sexton Chinese,Chinese,Sharjah,Al Nahda,3.7,31,False
+REST00117,Ryan Group Indian,Indian,Dubai,Deira,3.9,16,True
+REST00118,"Johnson, Miller and Sanchez Chinese",Chinese,Sharjah,Al Majaz,4.9,17,True
+REST00119,"Graham, Brown and Crawford Lebanese",Lebanese,Sharjah,Muwaileh,3.0,10,True
+REST00120,Galloway Group Arabic,Arabic,Sharjah,Al Taawun,4.2,38,True
+REST00121,Mccoy-West Chinese,Chinese,Abu Dhabi,Mussafah,4.9,26,True
+REST00122,Snyder-Kelly Chinese,Chinese,Dubai,Bur Dubai,4.7,15,True
+REST00123,Hart-Jackson Healthy,Healthy,Dubai,Jumeirah,3.7,17,True
+REST00124,Meadows-Myers Burgers,Burgers,Sharjah,Al Majaz,4.1,15,True
+REST00125,Walker-Burton Arabic,Arabic,Dubai,JLT,3.8,36,True
+REST00126,"Greene, Francis and Livingston Arabic",Arabic,Abu Dhabi,Mussafah,3.3,35,False
+REST00127,Ortiz-Hicks Pizza,Pizza,Abu Dhabi,Yas Island,4.5,23,True
+REST00128,Johnson Ltd Turkish,Turkish,Sharjah,Al Qasimia,5.0,25,False
+REST00129,"Anderson, Davis and Case Chinese",Chinese,Sharjah,Al Qasimia,3.4,20,True
+REST00130,"Brooks, Bates and Herrera Thai",Thai,Sharjah,University City,3.4,27,True
+REST00131,Gallegos Inc Chinese,Chinese,Abu Dhabi,Khalifa City,4.1,38,True
+REST00132,Woods and Sons Burgers,Burgers,Abu Dhabi,Tourist Club Area,3.5,24,True
+REST00133,"Robbins, Melton and Garcia Thai",Thai,Abu Dhabi,Khalifa City,4.4,24,True
+REST00134,Bush-Adkins Arabic,Arabic,Sharjah,Muwaileh,4.9,41,True
+REST00135,Finley and Sons Italian,Italian,Abu Dhabi,Tourist Club Area,3.0,20,True
+REST00136,Benjamin-Smith Healthy,Healthy,Sharjah,Rolla,4.3,35,True
+REST00137,Wu-Smith Thai,Thai,Dubai,Business Bay,3.7,23,True
+REST00138,Hoffman-Huynh Lebanese,Lebanese,Dubai,Dubai Silicon Oasis,3.6,35,True
+REST00139,"Walsh, Watson and Gonzalez Desserts",Desserts,Dubai,Al Barsha,4.7,40,True
+REST00140,Thompson-Nelson Pizza,Pizza,Dubai,Al Barsha,4.4,41,True
+REST00141,Graham-Campbell Desserts,Desserts,Dubai,Bur Dubai,3.8,38,True
+REST00142,Rice Ltd Italian,Italian,Abu Dhabi,Tourist Club Area,4.4,19,True
+REST00143,Smith-Phelps Turkish,Turkish,Dubai,Dubai Marina,3.7,29,True
+REST00144,"Rich, Perez and West Healthy",Healthy,Dubai,Mirdif,4.0,29,True
+REST00145,Webster-Hicks Mexican,Mexican,Dubai,JLT,3.0,30,True
+REST00146,Taylor Ltd Burgers,Burgers,Abu Dhabi,Mussafah,4.0,37,True
+REST00147,Ramirez-Hall Chinese,Chinese,Abu Dhabi,Tourist Club Area,4.1,14,True
+REST00148,Rojas LLC Desserts,Desserts,Sharjah,Al Qasimia,3.2,19,True
+REST00149,Hall-Chandler Italian,Italian,Abu Dhabi,Tourist Club Area,3.5,36,True
+REST00150,Parker-Ross Lebanese,Lebanese,Dubai,Mirdif,4.5,21,True
+REST00151,Thomas Ltd Turkish,Turkish,Sharjah,Al Qasimia,3.8,14,False
+REST00152,Robinson PLC Pizza,Pizza,Sharjah,Muwaileh,4.0,22,True
+REST00153,"Ryan, Greene and Short Thai",Thai,Dubai,JLT,4.2,43,True
+REST00154,"Adkins, Coleman and Brooks Burgers",Burgers,Dubai,JLT,3.2,23,True
+REST00155,"Durham, Paul and Gibson Pizza",Pizza,Abu Dhabi,Khalifa City,4.2,37,True
+REST00156,Solis-Mcmahon Lebanese,Lebanese,Dubai,Business Bay,3.5,12,False
+REST00157,Lloyd-Martin Burgers,Burgers,Sharjah,Al Qasimia,3.7,28,True
+REST00158,Sanchez PLC Mexican,Mexican,Abu Dhabi,Corniche,3.7,26,True
+REST00159,Nelson LLC Healthy,Healthy,Sharjah,Al Majaz,3.8,42,True
+REST00160,Valencia-Meyer Healthy,Healthy,Sharjah,University City,4.3,21,True
+REST00161,"Wood, Gregory and Little Burgers",Burgers,Sharjah,Al Nahda,4.2,35,True
+REST00162,Bradley Group Indian,Indian,Sharjah,Al Taawun,3.1,15,True
+REST00163,Smith Group Mexican,Mexican,Sharjah,Muwaileh,4.3,41,True
+REST00164,Diaz-Hensley Turkish,Turkish,Abu Dhabi,Khalifa City,4.6,23,False
+REST00165,"Khan, Campbell and Graham Arabic",Arabic,Sharjah,Al Majaz,3.6,35,True
+REST00166,Johnston Ltd Mexican,Mexican,Abu Dhabi,Yas Island,3.3,37,True
+REST00167,Allison Ltd Turkish,Turkish,Abu Dhabi,Tourist Club Area,3.9,32,True
+REST00168,Walker LLC Lebanese,Lebanese,Abu Dhabi,Al Reem Island,3.6,11,False
+REST00169,Martin-Stewart Thai,Thai,Sharjah,Al Taawun,3.2,11,True
+REST00170,"Stephens, Pineda and Reyes Italian",Italian,Dubai,Dubai Marina,3.6,44,True
+REST00171,Holt-Martin Mexican,Mexican,Dubai,JLT,4.5,13,False
+REST00172,"Solis, Valencia and Edwards Thai",Thai,Abu Dhabi,Yas Island,3.1,35,False
+REST00173,Jones-Austin Chinese,Chinese,Sharjah,Al Taawun,4.0,33,True
+REST00174,Reed Inc Turkish,Turkish,Dubai,Downtown Dubai,4.3,30,True
+REST00175,French PLC Indian,Indian,Sharjah,Rolla,3.8,12,True
+REST00176,Keller-Peterson Burgers,Burgers,Sharjah,Muwaileh,4.2,36,False
+REST00177,"Johnson, Henderson and Zavala Indian",Indian,Dubai,Jumeirah,3.1,15,True
+REST00178,Harrison LLC Indian,Indian,Sharjah,Rolla,3.3,22,True
+REST00179,"Jordan, Miller and Braun Arabic",Arabic,Abu Dhabi,Tourist Club Area,4.7,22,True
+REST00180,Hicks Inc Burgers,Burgers,Dubai,Downtown Dubai,3.2,41,True
+REST00181,Rice Inc Burgers,Burgers,Dubai,Jumeirah,4.4,34,True
+REST00182,"Brown, Rios and Smith Lebanese",Lebanese,Dubai,Al Barsha,4.6,26,True
+REST00183,Schultz-Gomez Turkish,Turkish,Dubai,Dubai Marina,4.7,41,True
+REST00184,Conway-Bishop Turkish,Turkish,Abu Dhabi,Tourist Club Area,3.6,40,True
+REST00185,Adams-Russell Italian,Italian,Sharjah,Al Qasimia,3.1,34,True
+REST00186,Alexander and Sons Burgers,Burgers,Dubai,Deira,3.1,34,False
+REST00187,"Davidson, Joseph and Christian Mexican",Mexican,Sharjah,University City,4.9,34,True
+REST00188,"Harrison, Johnson and Powers Pizza",Pizza,Abu Dhabi,Yas Island,4.7,26,True
+REST00189,Vega LLC Lebanese,Lebanese,Abu Dhabi,Khalifa City,3.7,20,True
+REST00190,"Adams, Nichols and Hernandez Indian",Indian,Sharjah,Al Taawun,5.0,23,True
+REST00191,Brown-Peters Thai,Thai,Dubai,Deira,3.9,43,True
+REST00192,"Walsh, Jackson and Wade Arabic",Arabic,Abu Dhabi,Corniche,4.5,21,True
+REST00193,Marks PLC Turkish,Turkish,Sharjah,Al Nahda,4.7,20,True
+REST00194,Garza LLC Turkish,Turkish,Abu Dhabi,Khalifa City,4.8,45,False
+REST00195,"Montgomery, Fletcher and Mckinney Italian",Italian,Dubai,Bur Dubai,3.4,24,True
+REST00196,"Jones, Howe and Mckinney Turkish",Turkish,Abu Dhabi,Al Reem Island,4.6,23,True
+REST00197,Stokes-Hebert Mexican,Mexican,Dubai,Jumeirah,4.2,17,True
+REST00198,"Scott, Green and Barrera Burgers",Burgers,Sharjah,Al Qasimia,3.9,16,True
+REST00199,Reid-Smith Indian,Indian,Sharjah,Rolla,4.9,28,True
+REST00200,Harper Ltd Burgers,Burgers,Abu Dhabi,Al Reem Island,4.1,34,False
+REST00201,"Francis, Jackson and Long Burgers",Burgers,Abu Dhabi,Yas Island,3.2,10,True
+REST00202,"Christian, Mccarthy and Garcia Indian",Indian,Dubai,Downtown Dubai,3.5,34,True
+REST00203,"Lopez, Smith and Khan Desserts",Desserts,Abu Dhabi,Tourist Club Area,3.8,31,True
+REST00204,Gonzalez-Smith Arabic,Arabic,Abu Dhabi,Yas Island,4.3,13,True
+REST00205,Grant Group Healthy,Healthy,Dubai,Business Bay,3.4,20,True
+REST00206,"Graham, Monroe and Huffman Burgers",Burgers,Dubai,Dubai Marina,3.2,45,True
+REST00207,Tate-Taylor Turkish,Turkish,Dubai,Jumeirah,3.8,31,True
+REST00208,"Fleming, Frazier and Johnson Lebanese",Lebanese,Dubai,Jumeirah,4.7,29,False
+REST00209,Sharp-Bond Arabic,Arabic,Sharjah,Al Majaz,3.7,29,False
+REST00210,Adams-Hunt Mexican,Mexican,Sharjah,Al Qasimia,3.2,16,True
+REST00211,Friedman PLC Italian,Italian,Dubai,Dubai Marina,4.1,38,True
+REST00212,Lloyd Ltd Thai,Thai,Abu Dhabi,Yas Island,3.7,25,True
+REST00213,Fisher-Fisher Lebanese,Lebanese,Sharjah,Al Majaz,5.0,39,True
+REST00214,"Rivers, Marshall and Cox Mexican",Mexican,Abu Dhabi,Corniche,4.4,30,True
+REST00215,Williams LLC Desserts,Desserts,Abu Dhabi,Yas Island,3.4,17,True
+REST00216,"Taylor, Strickland and Bryant Mexican",Mexican,Abu Dhabi,Al Reem Island,5.0,18,True
+REST00217,Blair Inc Italian,Italian,Abu Dhabi,Mussafah,4.4,32,True
+REST00218,"Riley, Liu and Barrera Lebanese",Lebanese,Abu Dhabi,Tourist Club Area,4.9,39,True
+REST00219,Thompson Ltd Desserts,Desserts,Sharjah,Al Taawun,3.0,20,True
+REST00220,Castillo Group Pizza,Pizza,Sharjah,Al Nahda,4.2,25,False
+REST00221,Montgomery-Payne Mexican,Mexican,Abu Dhabi,Mussafah,4.6,24,True
+REST00222,Ellis and Sons Thai,Thai,Abu Dhabi,Corniche,3.8,37,True
+REST00223,Hammond Ltd Lebanese,Lebanese,Sharjah,Al Taawun,3.6,39,True
+REST00224,"Lopez, Kennedy and Williams Indian",Indian,Abu Dhabi,Corniche,4.0,33,False
+REST00225,Cunningham Ltd Arabic,Arabic,Sharjah,Al Majaz,4.1,34,True
+REST00226,Mendez LLC Italian,Italian,Dubai,Bur Dubai,4.3,16,True
+REST00227,Henry LLC Desserts,Desserts,Abu Dhabi,Al Reem Island,3.8,44,True
+REST00228,"Harris, Montgomery and Figueroa Healthy",Healthy,Sharjah,Rolla,4.3,37,True
+REST00229,"Lee, Summers and Duncan Lebanese",Lebanese,Sharjah,Rolla,3.2,42,True
+REST00230,"Jackson, Salazar and Boyd Healthy",Healthy,Dubai,Dubai Marina,4.5,36,True
+REST00231,Lucas-White Chinese,Chinese,Abu Dhabi,Al Reem Island,3.0,41,True
+REST00232,Marquez Ltd Desserts,Desserts,Dubai,Jumeirah,4.0,19,True
+REST00233,Tucker-Booker Healthy,Healthy,Dubai,Dubai Silicon Oasis,3.3,19,True
+REST00234,Kirby PLC Mexican,Mexican,Sharjah,Rolla,4.6,10,True
+REST00235,"Harris, Hampton and Greene Mexican",Mexican,Abu Dhabi,Corniche,3.3,26,True
+REST00236,"Ross, Cook and Norman Arabic",Arabic,Sharjah,Al Majaz,3.1,21,False
+REST00237,Freeman PLC Italian,Italian,Abu Dhabi,Khalifa City,4.6,24,True
+REST00238,Smith PLC Healthy,Healthy,Sharjah,Al Qasimia,4.1,11,True
+REST00239,May-Barnes Healthy,Healthy,Abu Dhabi,Khalifa City,3.8,23,True
+REST00240,"Costa, Woodward and Townsend Turkish",Turkish,Dubai,Bur Dubai,4.4,40,True
+REST00241,Brown-Reeves Pizza,Pizza,Dubai,JLT,3.4,16,True
+REST00242,Thomas LLC Pizza,Pizza,Dubai,Jumeirah,3.9,13,True
+REST00243,Allen-Mitchell Burgers,Burgers,Abu Dhabi,Corniche,4.1,14,True
+REST00244,Fisher LLC Turkish,Turkish,Sharjah,Al Majaz,4.0,17,True
+REST00245,Davis and Sons Mexican,Mexican,Dubai,Downtown Dubai,3.0,18,True
+REST00246,Warner PLC Lebanese,Lebanese,Dubai,Bur Dubai,4.0,35,True
+REST00247,Roberts LLC Turkish,Turkish,Abu Dhabi,Khalifa City,4.4,33,True
+REST00248,"Mendoza, Peterson and Pena Turkish",Turkish,Dubai,Deira,4.3,36,False
+REST00249,Pena and Sons Pizza,Pizza,Sharjah,Al Taawun,3.3,12,True
+REST00250,Dean PLC Thai,Thai,Dubai,Dubai Silicon Oasis,4.4,14,False
+REST00251,"Burgess, Ferguson and Mclaughlin Burgers",Burgers,Dubai,JLT,3.4,26,True
+REST00252,"Ayers, Baldwin and Price Arabic",Arabic,Dubai,Al Barsha,3.9,39,True
+REST00253,"Jackson, Huff and Church Arabic",Arabic,Sharjah,Muwaileh,3.1,29,True
+REST00254,Brock-Harris Pizza,Pizza,Sharjah,Al Taawun,3.3,20,True
+REST00255,"Hunter, Evans and Keller Burgers",Burgers,Sharjah,University City,4.1,23,False
+REST00256,"Keller, Smith and Hart Italian",Italian,Dubai,Jumeirah,4.7,15,False
+REST00257,Jones Group Desserts,Desserts,Dubai,Mirdif,4.2,27,True
+REST00258,Edwards LLC Italian,Italian,Dubai,Downtown Dubai,5.0,20,True
+REST00259,Reed PLC Arabic,Arabic,Dubai,Mirdif,5.0,35,True
+REST00260,"James, Campbell and Cabrera Turkish",Turkish,Dubai,JLT,3.3,19,True
+REST00261,Morales Ltd Mexican,Mexican,Abu Dhabi,Mussafah,4.0,30,True
+REST00262,Mcmillan-Walker Italian,Italian,Abu Dhabi,Mussafah,4.5,27,True
+REST00263,Sanchez LLC Chinese,Chinese,Dubai,Downtown Dubai,4.3,32,True
+REST00264,Moss-Prince Arabic,Arabic,Dubai,Deira,4.9,39,False
+REST00265,King LLC Arabic,Arabic,Abu Dhabi,Tourist Club Area,4.9,29,True
+REST00266,Hardy Group Arabic,Arabic,Sharjah,Muwaileh,4.9,36,True
+REST00267,Green-Hopkins Chinese,Chinese,Sharjah,Al Qasimia,4.6,14,True
+REST00268,Carroll LLC Lebanese,Lebanese,Sharjah,Al Nahda,4.5,32,True
+REST00269,"Reynolds, Ward and Hood Mexican",Mexican,Sharjah,Al Qasimia,4.1,40,True
+REST00270,Page-Daniels Lebanese,Lebanese,Sharjah,Al Qasimia,3.7,31,True
+REST00271,Mullins LLC Healthy,Healthy,Abu Dhabi,Mussafah,4.6,27,True
+REST00272,Adams Ltd Arabic,Arabic,Abu Dhabi,Mussafah,4.3,37,True
+REST00273,"Carson, Green and Yang Indian",Indian,Sharjah,Muwaileh,4.6,10,True
+REST00274,Warren Ltd Chinese,Chinese,Abu Dhabi,Yas Island,4.5,37,True
+REST00275,"Hobbs, Wallace and Allen Turkish",Turkish,Dubai,Dubai Silicon Oasis,3.4,33,True
+REST00276,"Porter, Wright and Logan Mexican",Mexican,Sharjah,Al Nahda,4.7,34,True
+REST00277,Arnold-Cuevas Desserts,Desserts,Sharjah,Al Nahda,4.2,14,True
+REST00278,Pittman-Smith Arabic,Arabic,Sharjah,Rolla,4.3,44,True
+REST00279,Kelley-Johnson Desserts,Desserts,Sharjah,Muwaileh,3.3,21,True
+REST00280,Bailey LLC Mexican,Mexican,Dubai,Downtown Dubai,5.0,18,True
+REST00281,"Kelly, Perez and Gonzalez Burgers",Burgers,Dubai,JLT,4.9,13,True
+REST00282,Clark and Sons Thai,Thai,Dubai,Downtown Dubai,4.9,31,True
+REST00283,Beltran-Shah Mexican,Mexican,Dubai,Mirdif,4.5,26,True
+REST00284,"Sawyer, Green and Smith Desserts",Desserts,Abu Dhabi,Corniche,4.8,19,False
+REST00285,Rangel Inc Italian,Italian,Sharjah,Muwaileh,3.6,14,True
+REST00286,Cooper-Bell Italian,Italian,Dubai,Dubai Silicon Oasis,4.6,16,True
+REST00287,Tran and Sons Healthy,Healthy,Abu Dhabi,Corniche,4.2,43,True
+REST00288,Gregory Ltd Pizza,Pizza,Sharjah,Muwaileh,4.3,14,True
+REST00289,Massey-Anderson Chinese,Chinese,Sharjah,Al Majaz,4.4,42,True
+REST00290,"Gray, Valdez and Cook Turkish",Turkish,Sharjah,Al Majaz,3.7,36,True
+REST00291,Boyer-Bush Lebanese,Lebanese,Dubai,JLT,3.1,11,False
+REST00292,Anderson PLC Turkish,Turkish,Sharjah,Al Qasimia,3.9,14,True
+REST00293,Thompson-Graham Mexican,Mexican,Dubai,Business Bay,3.3,29,True
+REST00294,"Wilkins, Pitts and Morrison Burgers",Burgers,Sharjah,Al Qasimia,3.3,13,True
+REST00295,"Jarvis, Andersen and Henson Italian",Italian,Abu Dhabi,Al Reem Island,3.5,26,True
+REST00296,Turner-Phillips Arabic,Arabic,Sharjah,Al Qasimia,3.6,30,False
+REST00297,Klein-Johnson Burgers,Burgers,Abu Dhabi,Tourist Club Area,4.6,14,True
+REST00298,Gill and Sons Turkish,Turkish,Dubai,JLT,4.4,12,False
+REST00299,Kramer-Garza Italian,Italian,Dubai,Deira,4.6,28,True
+REST00300,Mason-Marquez Turkish,Turkish,Dubai,Dubai Marina,3.1,34,True
+REST00301,"Gonzales, Zuniga and Wilson Pizza",Pizza,Dubai,Jumeirah,4.6,10,True
+REST00302,Petty-Castillo Mexican,Mexican,Sharjah,University City,4.2,33,True
+REST00303,Chen-Trujillo Burgers,Burgers,Sharjah,Al Nahda,4.6,16,True
+REST00304,"Johnson, Gregory and Nicholson Chinese",Chinese,Abu Dhabi,Mussafah,4.1,32,False
+REST00305,Martin and Sons Italian,Italian,Abu Dhabi,Yas Island,4.2,23,True
+REST00306,"Monroe, Navarro and Mitchell Arabic",Arabic,Abu Dhabi,Yas Island,3.2,38,True
+REST00307,"Williams, Castro and Dudley Turkish",Turkish,Dubai,Dubai Silicon Oasis,3.3,15,True
+REST00308,Hughes Inc Indian,Indian,Dubai,Downtown Dubai,4.0,14,True
+REST00309,"Matthews, Drake and Bass Mexican",Mexican,Sharjah,Rolla,3.1,17,True
+REST00310,Fisher-Garcia Lebanese,Lebanese,Sharjah,Rolla,4.0,38,True
+REST00311,Perry Group Pizza,Pizza,Abu Dhabi,Khalifa City,3.4,31,True
+REST00312,"Clark, Meza and Lee Arabic",Arabic,Sharjah,Al Nahda,4.6,21,True
+REST00313,Wang-Simmons Chinese,Chinese,Dubai,Downtown Dubai,3.0,40,True
+REST00314,"Rivera, Rojas and Allen Lebanese",Lebanese,Dubai,Deira,3.3,34,True
+REST00315,Barrett Ltd Lebanese,Lebanese,Sharjah,University City,3.4,26,True
+REST00316,Stone PLC Turkish,Turkish,Sharjah,Al Nahda,3.3,22,True
+REST00317,"Bridges, Murray and Rodriguez Italian",Italian,Dubai,Downtown Dubai,4.1,27,True
+REST00318,Miller Ltd Lebanese,Lebanese,Sharjah,Rolla,4.5,18,True
+REST00319,"Williams, Jones and Gordon Indian",Indian,Sharjah,Al Majaz,4.9,31,True
+REST00320,"Nguyen, Morgan and Brooks Desserts",Desserts,Abu Dhabi,Mussafah,3.7,13,True
+REST00321,"Anderson, Cohen and Davenport Thai",Thai,Sharjah,Rolla,4.9,14,True
+REST00322,"Ellis, Martinez and King Arabic",Arabic,Sharjah,Rolla,3.4,19,True
+REST00323,Baker and Sons Arabic,Arabic,Dubai,Deira,3.1,12,True
+REST00324,Roberts Group Healthy,Healthy,Abu Dhabi,Corniche,4.8,18,True
+REST00325,Larson-Golden Arabic,Arabic,Sharjah,Muwaileh,4.6,17,True
+REST00326,Mitchell Inc Chinese,Chinese,Dubai,Jumeirah,4.5,38,True
+REST00327,Owen-Myers Thai,Thai,Sharjah,Rolla,3.1,41,True
+REST00328,Tucker-Wallace Pizza,Pizza,Sharjah,Al Taawun,4.0,26,True
+REST00329,"Walter, Baker and Houston Lebanese",Lebanese,Abu Dhabi,Yas Island,4.6,33,True
+REST00330,"Chase, Newton and Barker Turkish",Turkish,Sharjah,University City,4.7,16,True
+REST00331,Harris LLC Italian,Italian,Sharjah,Al Qasimia,3.6,33,False
+REST00332,"Marks, Crawford and Johnson Pizza",Pizza,Abu Dhabi,Yas Island,4.5,29,True
+REST00333,Adams-Harris Arabic,Arabic,Abu Dhabi,Al Reem Island,4.1,15,True
+REST00334,Wilson-Bauer Indian,Indian,Sharjah,Al Qasimia,4.1,44,True
+REST00335,Scott Inc Indian,Indian,Dubai,Dubai Marina,4.2,23,True
+REST00336,Evans-Romero Desserts,Desserts,Dubai,Downtown Dubai,3.2,22,True
+REST00337,Odonnell LLC Italian,Italian,Sharjah,Al Taawun,4.0,31,True
+REST00338,"Smith, Murphy and Baker Arabic",Arabic,Dubai,Mirdif,4.9,12,True
+REST00339,Lee and Sons Thai,Thai,Sharjah,Rolla,3.9,32,True
+REST00340,Lewis-Martinez Lebanese,Lebanese,Sharjah,Rolla,4.5,26,True
+REST00341,Anderson-Williams Desserts,Desserts,Abu Dhabi,Khalifa City,4.3,18,True
+REST00342,"Murphy, Hood and Underwood Healthy",Healthy,Sharjah,Al Nahda,3.3,10,True
+REST00343,Gibson-Spears Arabic,Arabic,Abu Dhabi,Tourist Club Area,3.4,34,True
+REST00344,"Park, Wright and Sims Chinese",Chinese,Abu Dhabi,Tourist Club Area,4.0,10,True
+REST00345,"Taylor, Gonzalez and Goodman Indian",Indian,Abu Dhabi,Mussafah,3.2,24,True
+REST00346,"Johnson, Estes and Thompson Italian",Italian,Abu Dhabi,Tourist Club Area,4.5,10,True
+REST00347,Cardenas-Ferguson Chinese,Chinese,Sharjah,University City,4.2,44,True
+REST00348,Jensen-Warren Pizza,Pizza,Abu Dhabi,Tourist Club Area,4.2,22,True
+REST00349,"Roberts, Santiago and Carrillo Mexican",Mexican,Dubai,Dubai Marina,4.4,44,True
+REST00350,King-Rodriguez Thai,Thai,Dubai,Dubai Silicon Oasis,3.2,15,True
+REST00351,Castillo-Hall Arabic,Arabic,Dubai,Jumeirah,4.9,34,False
+REST00352,Rodriguez-Baker Turkish,Turkish,Dubai,Dubai Marina,4.3,27,True
+REST00353,Cooper-Hernandez Indian,Indian,Abu Dhabi,Yas Island,4.2,33,True
+REST00354,Collins-Pope Arabic,Arabic,Dubai,Deira,3.0,39,True
+REST00355,"Lewis, Flores and Jimenez Thai",Thai,Sharjah,Rolla,4.8,29,True
+REST00356,Nunez-Page Thai,Thai,Abu Dhabi,Mussafah,4.0,26,True
+REST00357,Cross Ltd Arabic,Arabic,Dubai,Jumeirah,4.1,45,True
+REST00358,Cooper Group Thai,Thai,Abu Dhabi,Khalifa City,3.5,18,True
+REST00359,"Hicks, Woods and Norton Pizza",Pizza,Dubai,Mirdif,4.1,34,False
+REST00360,Arnold-Hubbard Indian,Indian,Sharjah,Rolla,3.4,45,True
+REST00361,"Reyes, Rhodes and Thomas Lebanese",Lebanese,Sharjah,Al Majaz,4.9,16,True
+REST00362,Nguyen and Sons Chinese,Chinese,Dubai,Al Barsha,3.7,30,True
+REST00363,Mcdonald-Jones Burgers,Burgers,Dubai,Dubai Marina,4.4,43,True
+REST00364,Davis Inc Lebanese,Lebanese,Dubai,Deira,4.1,21,True
+REST00365,Simpson-Wilson Healthy,Healthy,Dubai,Downtown Dubai,4.8,32,True
+REST00366,"Guzman, Fox and Haas Turkish",Turkish,Sharjah,Muwaileh,3.6,34,True
+REST00367,Hart LLC Pizza,Pizza,Sharjah,Al Nahda,4.8,15,True
+REST00368,Gomez-Waller Healthy,Healthy,Dubai,JLT,3.2,42,True
+REST00369,Harris Ltd Indian,Indian,Sharjah,Al Qasimia,3.0,22,False
+REST00370,Barron Ltd Italian,Italian,Dubai,Deira,4.7,13,True
+REST00371,Anderson PLC Italian,Italian,Dubai,Business Bay,3.8,35,True
+REST00372,Ramos-Miller Pizza,Pizza,Sharjah,Al Majaz,4.8,42,True
+REST00373,"Beard, Kirby and Harrington Burgers",Burgers,Abu Dhabi,Mussafah,3.1,13,True
+REST00374,Howard Inc Thai,Thai,Dubai,Dubai Silicon Oasis,4.0,17,True
+REST00375,Allison-Perry Indian,Indian,Dubai,JLT,3.5,28,True
+REST00376,Watson PLC Lebanese,Lebanese,Sharjah,University City,3.9,36,True
+REST00377,"Baker, Lewis and Peterson Turkish",Turkish,Dubai,JLT,3.4,26,True
+REST00378,Singleton Group Italian,Italian,Sharjah,Rolla,4.1,19,True
+REST00379,Booker-Scott Chinese,Chinese,Sharjah,Al Qasimia,3.4,16,True
+REST00380,"Brady, Sutton and Johnson Turkish",Turkish,Abu Dhabi,Tourist Club Area,3.4,11,True
+REST00381,Simmons-Sullivan Arabic,Arabic,Dubai,Jumeirah,4.2,21,True
+REST00382,Terry and Sons Chinese,Chinese,Abu Dhabi,Tourist Club Area,4.9,40,True
+REST00383,"Kramer, Kennedy and Allen Healthy",Healthy,Dubai,Deira,4.2,18,True
+REST00384,"Wallace, Hooper and Hall Mexican",Mexican,Abu Dhabi,Yas Island,3.7,12,True
+REST00385,Cruz-Fleming Indian,Indian,Abu Dhabi,Tourist Club Area,4.4,38,True
+REST00386,Lee LLC Lebanese,Lebanese,Dubai,Mirdif,4.9,23,True
+REST00387,Collins-Hill Burgers,Burgers,Abu Dhabi,Khalifa City,4.2,22,True
+REST00388,"Martin, Chavez and Mathews Mexican",Mexican,Abu Dhabi,Khalifa City,3.5,15,True
+REST00389,Lee Ltd Chinese,Chinese,Dubai,Deira,4.8,14,True
+REST00390,"Richmond, Moses and Flynn Mexican",Mexican,Sharjah,Al Nahda,4.2,23,True
+REST00391,"Berry, Robbins and Chavez Lebanese",Lebanese,Dubai,Downtown Dubai,4.9,41,True
+REST00392,"Fowler, Graves and Carlson Indian",Indian,Sharjah,Muwaileh,3.9,42,True
+REST00393,"Wilson, Roberts and Clark Lebanese",Lebanese,Sharjah,Al Majaz,4.1,11,True
+REST00394,Webb-Shepherd Lebanese,Lebanese,Abu Dhabi,Corniche,4.7,44,True
+REST00395,Johnson Ltd Italian,Italian,Sharjah,University City,3.8,41,True
+REST00396,Gray Group Pizza,Pizza,Sharjah,Al Qasimia,3.9,35,True
+REST00397,Taylor-Bauer Thai,Thai,Dubai,Dubai Marina,3.1,33,True
+REST00398,"Meyers, Hopkins and Roberts Turkish",Turkish,Sharjah,Al Majaz,3.2,25,True
+REST00399,Ryan and Sons Indian,Indian,Abu Dhabi,Yas Island,4.7,39,True
+REST00400,Warren Ltd Burgers,Burgers,Abu Dhabi,Tourist Club Area,4.8,31,True
+REST00401,"Washington, Ortiz and Bailey Mexican",Mexican,Dubai,Dubai Marina,3.4,22,True
+REST00402,"Gibson, Davis and Barr Indian",Indian,Sharjah,University City,3.3,22,True
+REST00403,Carter Ltd Desserts,Desserts,Dubai,Al Barsha,4.1,20,True
+REST00404,"Huang, Salinas and Patterson Mexican",Mexican,Sharjah,University City,3.3,24,True
+REST00405,Flowers-Carrillo Lebanese,Lebanese,Abu Dhabi,Al Reem Island,5.0,10,True
+REST00406,"Hall, Carrillo and Fuller Chinese",Chinese,Sharjah,University City,4.4,10,True
+REST00407,"Leblanc, Pittman and Henderson Healthy",Healthy,Abu Dhabi,Corniche,4.0,42,True
+REST00408,Davis LLC Healthy,Healthy,Dubai,Mirdif,3.6,37,True
+REST00409,Shannon-Harrison Thai,Thai,Abu Dhabi,Khalifa City,3.7,14,True
+REST00410,Chambers PLC Burgers,Burgers,Sharjah,Al Nahda,3.9,17,True
+REST00411,Smith-Brown Burgers,Burgers,Dubai,Dubai Marina,3.9,36,True
+REST00412,"Hernandez, Curry and Carlson Burgers",Burgers,Dubai,Dubai Silicon Oasis,4.6,15,True
+REST00413,Hebert LLC Thai,Thai,Abu Dhabi,Corniche,4.8,33,True
+REST00414,Franco-Mcintosh Thai,Thai,Dubai,JLT,4.4,37,True
+REST00415,"Sandoval, Barnett and Trevino Lebanese",Lebanese,Abu Dhabi,Corniche,4.3,11,True
+REST00416,"Boyd, Harmon and Bailey Lebanese",Lebanese,Abu Dhabi,Tourist Club Area,4.5,33,True
+REST00417,"Jones, Friedman and Powers Thai",Thai,Sharjah,Al Majaz,4.3,40,True
+REST00418,Nicholson-Hernandez Italian,Italian,Dubai,Downtown Dubai,4.9,17,False
+REST00419,"Welch, Brown and Bell Arabic",Arabic,Dubai,Mirdif,3.8,28,True
+REST00420,"Wolfe, Stewart and Schmitt Lebanese",Lebanese,Sharjah,University City,4.6,25,True
+REST00421,Miller-Gates Thai,Thai,Sharjah,University City,4.2,43,True
+REST00422,"Brown, Knapp and Gordon Chinese",Chinese,Sharjah,Al Nahda,3.6,35,True
+REST00423,Miller and Sons Chinese,Chinese,Abu Dhabi,Corniche,3.4,39,True
+REST00424,Miller Ltd Arabic,Arabic,Abu Dhabi,Corniche,4.4,14,True
+REST00425,"Robinson, Martin and Perry Arabic",Arabic,Dubai,Business Bay,4.7,21,True
+REST00426,Stephens PLC Burgers,Burgers,Abu Dhabi,Corniche,4.1,10,True
+REST00427,Mitchell-Flynn Pizza,Pizza,Sharjah,University City,4.7,41,True
+REST00428,Jennings Ltd Indian,Indian,Dubai,JLT,3.2,39,True
+REST00429,Green and Sons Italian,Italian,Sharjah,Al Taawun,3.4,26,True
+REST00430,Evans-Foley Indian,Indian,Abu Dhabi,Khalifa City,4.7,33,True
+REST00431,Giles Inc Pizza,Pizza,Dubai,Jumeirah,3.7,42,False
+REST00432,Mckay-Everett Burgers,Burgers,Dubai,Dubai Marina,3.2,26,False
+REST00433,"Parks, Brown and Burton Burgers",Burgers,Sharjah,Al Qasimia,4.6,12,True
+REST00434,Bell-Thomas Lebanese,Lebanese,Dubai,Dubai Marina,4.1,15,True
+REST00435,Rodriguez and Sons Arabic,Arabic,Sharjah,Al Nahda,3.5,29,True
+REST00436,"Rich, Hughes and Lewis Mexican",Mexican,Dubai,Al Barsha,3.6,10,False
+REST00437,"Friedman, Fritz and Vazquez Lebanese",Lebanese,Abu Dhabi,Al Reem Island,3.2,37,False
+REST00438,Kerr Inc Burgers,Burgers,Sharjah,Muwaileh,4.1,26,False
+REST00439,Schneider-Lee Healthy,Healthy,Dubai,Dubai Silicon Oasis,3.5,33,True
+REST00440,White-Wheeler Mexican,Mexican,Sharjah,Al Qasimia,3.1,40,True
+REST00441,"Shields, Davis and Garcia Chinese",Chinese,Dubai,Bur Dubai,3.9,17,True
+REST00442,Romero-White Italian,Italian,Dubai,Downtown Dubai,4.0,17,False
+REST00443,Mayo-Hubbard Arabic,Arabic,Dubai,Mirdif,4.8,13,False
+REST00444,"Smith, James and Pierce Lebanese",Lebanese,Dubai,Business Bay,3.2,13,True
+REST00445,Smith-Franklin Chinese,Chinese,Abu Dhabi,Khalifa City,4.3,21,True
+REST00446,"Carter, Blevins and Cunningham Indian",Indian,Abu Dhabi,Yas Island,3.5,26,True
+REST00447,"Hartman, Adams and Boyd Lebanese",Lebanese,Abu Dhabi,Khalifa City,4.2,10,True
+REST00448,Edwards Inc Lebanese,Lebanese,Sharjah,Al Qasimia,3.1,34,False
+REST00449,Fischer-Martin Healthy,Healthy,Sharjah,Al Taawun,3.4,25,True
+REST00450,"Avila, Rodriguez and Pearson Arabic",Arabic,Sharjah,Al Qasimia,3.9,34,False
+REST00451,"Bell, Parsons and Baker Lebanese",Lebanese,Sharjah,Muwaileh,3.5,15,True
+REST00452,"Powell, Reid and Miller Chinese",Chinese,Dubai,Bur Dubai,4.8,29,True
+REST00453,Nelson-Smith Burgers,Burgers,Abu Dhabi,Khalifa City,4.7,10,True
+REST00454,Dominguez-Jones Italian,Italian,Abu Dhabi,Khalifa City,3.9,28,False
+REST00455,"Brown, Walker and Hamilton Burgers",Burgers,Dubai,Al Barsha,3.2,44,True
+REST00456,Garcia LLC Pizza,Pizza,Dubai,Business Bay,3.6,37,True
+REST00457,"Carr, Burke and Lynch Italian",Italian,Dubai,Dubai Silicon Oasis,3.7,45,True
+REST00458,"Martinez, Castillo and Smith Desserts",Desserts,Abu Dhabi,Khalifa City,3.8,18,True
+REST00459,Cunningham-Miller Healthy,Healthy,Abu Dhabi,Yas Island,3.6,23,True
+REST00460,Hale and Sons Mexican,Mexican,Sharjah,Rolla,3.2,27,True
+REST00461,"Dyer, Gray and Armstrong Indian",Indian,Abu Dhabi,Tourist Club Area,3.6,23,True
+REST00462,Elliott PLC Mexican,Mexican,Dubai,Dubai Silicon Oasis,4.3,29,True
+REST00463,Williams Inc Chinese,Chinese,Sharjah,Al Taawun,3.7,33,False
+REST00464,"Miller, Rogers and Nelson Turkish",Turkish,Abu Dhabi,Mussafah,4.1,12,True
+REST00465,Thompson Inc Pizza,Pizza,Dubai,Deira,3.4,20,True
+REST00466,Wallace PLC Lebanese,Lebanese,Sharjah,Muwaileh,3.5,10,False
+REST00467,Myers-Ellis Italian,Italian,Sharjah,Al Taawun,3.3,39,False
+REST00468,"Harrison, Young and Munoz Thai",Thai,Dubai,Mirdif,4.7,12,True
+REST00469,"Watson, Williams and Meadows Italian",Italian,Sharjah,University City,3.4,23,True
+REST00470,Williams-Lynch Thai,Thai,Dubai,Jumeirah,4.6,32,True
+REST00471,Taylor-Moore Chinese,Chinese,Sharjah,Muwaileh,4.6,25,True
+REST00472,"Griffin, Smith and Jensen Desserts",Desserts,Dubai,Deira,3.1,12,True
+REST00473,Mills-Kim Burgers,Burgers,Abu Dhabi,Yas Island,3.1,40,False
+REST00474,Chen Ltd Mexican,Mexican,Sharjah,Al Taawun,3.8,37,True
+REST00475,"Murphy, Nicholson and Ponce Turkish",Turkish,Sharjah,Al Nahda,3.8,31,True
+REST00476,Smith Ltd Lebanese,Lebanese,Dubai,JLT,3.3,21,False
+REST00477,Patterson-Cole Arabic,Arabic,Sharjah,Al Nahda,4.3,35,True
+REST00478,Schwartz PLC Mexican,Mexican,Dubai,Mirdif,3.8,40,True
+REST00479,"Gilmore, Melton and Owen Indian",Indian,Abu Dhabi,Corniche,3.7,18,True
+REST00480,Gillespie Group Thai,Thai,Dubai,Dubai Silicon Oasis,4.3,35,True
+REST00481,Espinoza Inc Italian,Italian,Sharjah,University City,4.6,43,True
+REST00482,"Morton, Wright and Greer Arabic",Arabic,Dubai,Downtown Dubai,4.9,43,True
+REST00483,Mendoza-White Lebanese,Lebanese,Dubai,Dubai Marina,4.2,26,False
+REST00484,Jenkins PLC Lebanese,Lebanese,Sharjah,Rolla,3.8,18,True
+REST00485,Hines Inc Italian,Italian,Sharjah,Al Majaz,4.6,35,True
+REST00486,"Huang, Smith and Yu Indian",Indian,Sharjah,Muwaileh,3.3,28,True
+REST00487,Green and Sons Healthy,Healthy,Dubai,Jumeirah,4.0,12,False
+REST00488,Berg Ltd Burgers,Burgers,Sharjah,Rolla,4.3,40,False
+REST00489,"Moody, Romero and Clark Lebanese",Lebanese,Sharjah,Rolla,3.5,45,True
+REST00490,Montes Ltd Chinese,Chinese,Dubai,Dubai Marina,4.1,19,False
+REST00491,"Le, Jackson and Johnson Healthy",Healthy,Sharjah,Rolla,4.6,11,True
+REST00492,Hall PLC Burgers,Burgers,Sharjah,Al Taawun,4.2,40,True
+REST00493,"Baker, West and Ruiz Mexican",Mexican,Sharjah,University City,4.5,30,True
+REST00494,Benson Inc Arabic,Arabic,Sharjah,Al Taawun,3.7,19,True
+REST00495,Thompson-Smith Desserts,Desserts,Sharjah,Al Nahda,4.9,18,True
+REST00496,Thompson PLC Arabic,Arabic,Abu Dhabi,Mussafah,3.8,44,False
+REST00497,Mendoza Inc Lebanese,Lebanese,Abu Dhabi,Al Reem Island,4.8,13,True
+REST00498,Munoz LLC Burgers,Burgers,Abu Dhabi,Tourist Club Area,3.0,40,True
+REST00499,White-Carter Desserts,Desserts,Abu Dhabi,Corniche,4.5,35,True
+REST00500,Bell Ltd Arabic,Arabic,Sharjah,Al Nahda,4.3,34,True
