@@ -159,6 +159,52 @@ def load_latest_alerts():
         """
     )
 
+def load_rider_metrics():
+    return read_sql(
+        """
+        SELECT metric_name, metric_value, updated_at
+        FROM analytics.rider_metrics
+        ORDER BY metric_name;
+        """
+    )
+
+
+def load_latest_rider_states():
+    return read_sql(
+        """
+        SELECT
+            rider_id,
+            current_order_id,
+            latest_delivery_status,
+            latest_latitude,
+            latest_longitude,
+            latest_speed_kmph,
+            last_location_at,
+            last_delivery_event_at,
+            updated_at
+        FROM analytics.rider_realtime_state
+        ORDER BY updated_at DESC
+        LIMIT 20;
+        """
+    )
+
+
+def load_rider_delivery_summary():
+    return read_sql(
+        """
+        SELECT
+            rider_id,
+            assigned_count,
+            picked_up_count,
+            on_the_way_count,
+            delivered_count,
+            delivery_failed_count,
+            updated_at
+        FROM analytics.rider_delivery_summary
+        ORDER BY delivered_count DESC, updated_at DESC
+        LIMIT 20;
+        """
+    )
 
 def display_header():
     st.title("🍔 Food Delivery Real-Time Data Platform")
@@ -322,6 +368,67 @@ def display_alerts(alerts_df):
 
     st.dataframe(alerts_df, use_container_width=True)
 
+def display_rider_operations(
+    rider_metrics_df,
+    latest_rider_states_df,
+    rider_delivery_summary_df,
+):
+    st.subheader("Rider Operations")
+
+    if rider_metrics_df.empty:
+        st.warning("No rider metrics available yet.")
+        return
+
+    col1, col2, col3, col4 = st.columns(4)
+
+    col1.metric(
+        "Unique Riders Seen",
+        int(get_metric_value(rider_metrics_df, "unique_riders_seen")),
+    )
+    col2.metric(
+        "Location Updates",
+        int(get_metric_value(rider_metrics_df, "rider_location_update_count")),
+    )
+    col3.metric(
+        "Orders Assigned",
+        int(get_metric_value(rider_metrics_df, "rider_assigned_count")),
+    )
+    col4.metric(
+        "Orders Delivered",
+        int(get_metric_value(rider_metrics_df, "rider_delivered_count")),
+    )
+
+    st.markdown("### Rider Activity Metrics")
+
+    display_df = rider_metrics_df.copy()
+    display_df["metric_name"] = display_df["metric_name"].str.replace(
+        "_",
+        " ",
+    ).str.title()
+
+    fig = px.bar(
+        display_df,
+        x="metric_name",
+        y="metric_value",
+        title="Rider Operations Metrics",
+        text="metric_value",
+    )
+
+    st.plotly_chart(fig, use_container_width=True)
+
+    st.markdown("### Latest Rider States")
+
+    if latest_rider_states_df.empty:
+        st.warning("No latest rider states available yet.")
+    else:
+        st.dataframe(latest_rider_states_df, use_container_width=True)
+
+    st.markdown("### Top Riders by Delivered Orders")
+
+    if rider_delivery_summary_df.empty:
+        st.warning("No rider delivery summary available yet.")
+    else:
+        st.dataframe(rider_delivery_summary_df, use_container_width=True)
 
 def main():
     display_header()
@@ -332,6 +439,9 @@ def main():
     latest_orders_df = load_latest_orders()
     latest_sessions_df = load_latest_customer_sessions()
     alerts_df = load_latest_alerts()
+    rider_metrics_df = load_rider_metrics()
+    latest_rider_states_df = load_latest_rider_states()
+    rider_delivery_summary_df = load_rider_delivery_summary()
 
     display_executive_overview(
         order_metrics_df,
@@ -340,13 +450,14 @@ def main():
 
     st.divider()
 
-    tab1, tab2, tab3, tab4 = st.tabs(
-        [
-            "Order Operations",
-            "Customer Funnel",
-            "Latest States",
-            "Alerts",
-        ]
+    tab1, tab2, tab3, tab4, tab5 = st.tabs(
+    [
+        "Order Operations",
+        "Customer Funnel",
+        "Rider Operations",
+        "Latest States",
+        "Alerts",
+    ]
     )
 
     with tab1:
@@ -359,6 +470,13 @@ def main():
         )
 
     with tab3:
+        display_rider_operations(
+        rider_metrics_df,
+        latest_rider_states_df,
+        rider_delivery_summary_df,
+        )
+    
+    with tab4:
         col1, col2 = st.columns(2)
 
         with col1:
@@ -367,7 +485,7 @@ def main():
         with col2:
             display_latest_customer_sessions(latest_sessions_df)
 
-    with tab4:
+    with tab5:
         display_alerts(alerts_df)
 
 
