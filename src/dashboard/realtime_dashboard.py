@@ -74,8 +74,7 @@ def load_order_metrics():
     return read_sql(
         """
         SELECT metric_name, metric_value, updated_at
-        FROM analytics.live_order_metrics
-        ORDER BY metric_name;
+        FROM analytics.vw_order_operations;
         """
     )
 
@@ -84,7 +83,8 @@ def load_customer_app_metrics():
     return read_sql(
         """
         SELECT metric_name, metric_value, updated_at
-        FROM analytics.customer_app_event_metrics
+        FROM analytics.vw_customer_funnel_summary
+        WHERE metric_category = 'event_count'
         ORDER BY metric_name;
         """
     )
@@ -94,7 +94,8 @@ def load_customer_funnel_metrics():
     return read_sql(
         """
         SELECT metric_name, metric_value, updated_at
-        FROM analytics.customer_funnel_metrics
+        FROM analytics.vw_customer_funnel_summary
+        WHERE metric_category = 'conversion_rate'
         ORDER BY metric_name;
         """
     )
@@ -103,20 +104,8 @@ def load_customer_funnel_metrics():
 def load_latest_orders():
     return read_sql(
         """
-        SELECT
-            order_id,
-            customer_id,
-            restaurant_id,
-            rider_id,
-            order_total,
-            payment_status,
-            restaurant_decision,
-            latest_delivery_status,
-            created_at,
-            delivered_at,
-            updated_at
-        FROM analytics.order_lifecycle_state
-        ORDER BY updated_at DESC
+        SELECT *
+        FROM analytics.vw_latest_order_states
         LIMIT 20;
         """
     )
@@ -125,18 +114,8 @@ def load_latest_orders():
 def load_latest_customer_sessions():
     return read_sql(
         """
-        SELECT
-            session_id,
-            customer_id,
-            restaurant_id,
-            menu_item_id,
-            latest_event_type,
-            event_count,
-            first_event_at,
-            latest_event_at,
-            updated_at
-        FROM analytics.customer_app_session_state
-        ORDER BY updated_at DESC
+        SELECT *
+        FROM analytics.vw_latest_customer_sessions
         LIMIT 20;
         """
     )
@@ -145,16 +124,8 @@ def load_latest_customer_sessions():
 def load_latest_alerts():
     return read_sql(
         """
-        SELECT
-            alert_id,
-            alert_type,
-            severity,
-            order_id,
-            alert_message,
-            created_at,
-            is_resolved
-        FROM monitoring.realtime_alerts
-        ORDER BY created_at DESC
+        SELECT *
+        FROM analytics.vw_realtime_alerts
         LIMIT 20;
         """
     )
@@ -163,8 +134,7 @@ def load_rider_metrics():
     return read_sql(
         """
         SELECT metric_name, metric_value, updated_at
-        FROM analytics.rider_metrics
-        ORDER BY metric_name;
+        FROM analytics.vw_rider_operations_summary;
         """
     )
 
@@ -172,18 +142,8 @@ def load_rider_metrics():
 def load_latest_rider_states():
     return read_sql(
         """
-        SELECT
-            rider_id,
-            current_order_id,
-            latest_delivery_status,
-            latest_latitude,
-            latest_longitude,
-            latest_speed_kmph,
-            last_location_at,
-            last_delivery_event_at,
-            updated_at
-        FROM analytics.rider_realtime_state
-        ORDER BY updated_at DESC
+        SELECT *
+        FROM analytics.vw_latest_rider_states
         LIMIT 20;
         """
     )
@@ -192,16 +152,8 @@ def load_latest_rider_states():
 def load_rider_delivery_summary():
     return read_sql(
         """
-        SELECT
-            rider_id,
-            assigned_count,
-            picked_up_count,
-            on_the_way_count,
-            delivered_count,
-            delivery_failed_count,
-            updated_at
-        FROM analytics.rider_delivery_summary
-        ORDER BY delivered_count DESC, updated_at DESC
+        SELECT *
+        FROM analytics.vw_top_riders_by_deliveries
         LIMIT 20;
         """
     )
