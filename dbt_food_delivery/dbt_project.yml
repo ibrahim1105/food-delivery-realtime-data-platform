@@ -1,0 +1,12 @@
+name: "dbt_food_delivery"
+version: "1.0.0"
+config-version: 2
+
+profile: "dbt_food_delivery"
+
+model-paths: ["models"]
+
+models:
+  dbt_food_delivery:
+    gold:
+      +materialized: view

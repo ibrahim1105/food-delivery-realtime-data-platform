@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: gold
+    database: food_delivery
+    schema: gold
+    tables:
+      - name: order_summary
+      - name: payment_summary
+      - name: customer_funnel_summary
+      - name: rider_performance_summary
+      - name: restaurant_order_summary
+      - name: restaurant_decision_summary

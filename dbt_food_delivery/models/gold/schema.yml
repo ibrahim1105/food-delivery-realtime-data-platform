@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: mart_order_summary
+    description: "Business-level order summary created from Gold order data."
+    columns:
+      - name: total_orders
+        tests:
+          - not_null
+      - name: total_revenue
+        tests:
+          - not_null
+
+  - name: mart_payment_summary
+    description: "Payment summary by payment status and payment method."
+    columns:
+      - name: payment_status
+        tests:
+          - not_null
+      - name: payment_method
+        tests:
+          - not_null
+      - name: payment_count
+        tests:
+          - not_null
+
+  - name: mart_customer_funnel_summary
+    description: "Customer app funnel metrics by event type."
+    columns:
+      - name: event_type
+        tests:
+          - not_null
+      - name: event_count
+        tests:
+          - not_null
+
+  - name: mart_rider_performance_summary
+    description: "Rider performance metrics from delivery lifecycle data."
+    columns:
+      - name: rider_id
+        tests:
+          - not_null
+      - name: delivered_count
+        tests:
+          - not_null

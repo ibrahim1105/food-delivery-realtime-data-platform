@@ -1,0 +1,12 @@
+dbt_food_delivery:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: postgres
+      password: postgres
+      port: 5434
+      dbname: food_delivery
+      schema: marts
+      threads: 4
